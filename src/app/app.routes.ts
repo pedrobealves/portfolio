@@ -6,5 +6,9 @@ export const routes: Routes = [
     path: '',
     component: Home,
     title: 'Pedro Bernardi | Portfolio'
+  },
+  {
+    path: '**',
+    redirectTo: ''
   }
 ]

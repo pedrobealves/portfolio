@@ -66,6 +66,12 @@
               "extractLicenses": false,
               "sourceMap": true,
               "polyfills": ["@angular/localize/init"]
+            },
+            "development-en": {
+              "optimization": false,
+              "extractLicenses": false,
+              "sourceMap": true,
+              "localize": ["en"]
             }
           },
           "defaultConfiguration": "production"
@@ -78,6 +84,9 @@
             },
             "development": {
               "buildTarget": "portfolio:build:development"
+            },
+            "development-en": {
+              "buildTarget": "portfolio:build:development-en"
             }
           },
           "defaultConfiguration": "development"

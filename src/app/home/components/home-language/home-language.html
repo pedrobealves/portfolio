@@ -1,11 +1,20 @@
 <div class="language">
   <a
     class="switch"
-    [class.switch--en]="isEn"
+    [class.switch--en]="isEnActive()"
+    [class.switch--switching]="isSwitching()"
     [href]="otherHref"
+    [attr.hreflang]="targetLocale"
     aria-label="Trocar idioma"
     i18n-aria-label="@@switchLanguage"
+    (click)="onSwitchClick()"
   >
-    <span class="switch__knob">{{ label }}</span>
+    <span class="switch__knob" aria-hidden="true"></span>
+    <span class="switch__option" [class.switch__option--active]="!isEnActive()" aria-hidden="true">
+      PT
+    </span>
+    <span class="switch__option" [class.switch__option--active]="isEnActive()" aria-hidden="true">
+      EN
+    </span>
   </a>
 </div>
