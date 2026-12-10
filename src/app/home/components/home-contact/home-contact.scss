@@ -65,5 +65,12 @@
         }
       }
     }
+
+    .download-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45em;
+      white-space: nowrap;
+    }
   }
 }

@@ -1,19 +1,29 @@
 [
   {
     "name": "Pós-graduação em IA Generativa Aplicada",
+    "cvTitle": "Especialização em IA Generativa Aplicada",
     "degree": "Especialização (Lato Sensu)",
     "institution": "UTFPR",
+    "institutionFull": "Universidade Tecnológica Federal do Paraná – UTFPR",
+    "location": "Curitiba, Brasil",
     "start": "2026",
-    "end": "2028",
+    "end": "Previsto 2028",
+    "cvPeriod": "2026 – Previsto 2028",
+    "includeInCv": true,
     "logo": "assets/images/pos-utfpr.svg",
     "description": "Ciclo completo de IA generativa: LLMOps, RAG e fine-tuning (LoRA/PEFT), agentes autônomos com LangGraph, avaliação com RAGAs e TruLens, e governança (NIST AI RMF, EU AI Act). Em andamento."
   },
   {
     "name": "Bacharelado em Engenharia de Computação",
+    "cvTitle": "Bacharelado em Engenharia de Computação",
     "degree": "Graduação",
     "institution": "UTFPR",
+    "institutionFull": "Universidade Tecnológica Federal do Paraná – UTFPR",
+    "location": "Cornélio Procópio, Brasil",
     "start": "2017",
     "end": "2025",
+    "cvPeriod": "2017 – 2025",
+    "includeInCv": true,
     "logo": "assets/images/utfpr.svg",
     "description": "Formação em software, hardware e sistemas integrados: algoritmos, estruturas de dados, arquitetura de software, sistemas distribuídos, redes, segurança, eletrônica e sistemas embarcados."
   }

@@ -2,9 +2,13 @@
 
 # Compiled output
 /dist
+dist/cv/
 /tmp
 /out-tsc
 /bazel-out
+
+# Local CV secrets (phone number, private overlays)
+cv.local.json
 
 # Node
 /node_modules

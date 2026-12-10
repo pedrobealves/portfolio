@@ -1,9 +1,17 @@
-import { ChangeDetectionStrategy, Component, LOCALE_ID, inject } from '@angular/core'
+import { ChangeDetectionStrategy, Component, LOCALE_ID, computed, inject, signal } from '@angular/core'
+
+type SupportedLocale = 'pt-BR' | 'en'
+
+type LocaleOption = {
+  isEn: boolean
+  otherHref: string
+  targetLocale: SupportedLocale
+}
 
 const LOCALES = {
-  'pt-BR': { label: 'PT', isEn: false, otherHref: '/en/' },
-  en: { label: 'EN', isEn: true, otherHref: '/' }
-} as const
+  'pt-BR': { isEn: false, otherHref: '/en/', targetLocale: 'en' },
+  en: { isEn: true, otherHref: '/', targetLocale: 'pt-BR' }
+} as const satisfies Record<SupportedLocale, LocaleOption>
 
 @Component({
   selector: 'app-home-language',
@@ -13,8 +21,15 @@ const LOCALES = {
   changeDetection: ChangeDetectionStrategy.OnPush
 })
 export class HomeLanguage {
-  private readonly locale = LOCALES[inject(LOCALE_ID) as keyof typeof LOCALES] ?? LOCALES['pt-BR']
-  protected readonly label = this.locale.label
-  protected readonly isEn = this.locale.isEn
-  protected readonly otherHref = this.locale.otherHref
+  private readonly current = inject(LOCALE_ID) === 'en' ? LOCALES.en : LOCALES['pt-BR']
+  protected readonly otherHref = this.current.otherHref
+  protected readonly targetLocale = this.current.targetLocale
+  protected readonly isSwitching = signal(false)
+  protected readonly isEnActive = computed(() =>
+    this.isSwitching() ? !this.current.isEn : this.current.isEn
+  )
+
+  protected onSwitchClick(): void {
+    this.isSwitching.set(true)
+  }
 }

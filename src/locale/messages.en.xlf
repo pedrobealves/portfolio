@@ -26,12 +26,12 @@
           <context context-type="linenumber">6,7</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="contactCta" datatype="html">
-        <source>Contato</source>
-        <target>Contact</target>
+      <trans-unit id="downloadCvCta" datatype="html">
+        <source>Baixar CV</source>
+        <target>Download CV</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/home/components/home-contact/home-contact.html</context>
-          <context context-type="linenumber">11,13</context>
+          <context context-type="linenumber">9,10</context>
         </context-group>
       </trans-unit>
       <trans-unit id="educationTitle" datatype="html">

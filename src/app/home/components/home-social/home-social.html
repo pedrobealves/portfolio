@@ -7,7 +7,7 @@
         [href]="social.href"
         target="_blank"
         rel="noopener noreferrer"
-        [attr.aria-label]="social.name"
+        [attr.aria-label]="social.label ?? social.name"
         app-round-button
         size="big"
       >

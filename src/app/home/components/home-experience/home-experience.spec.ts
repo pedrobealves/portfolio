@@ -11,8 +11,18 @@ const EXPERIENCE = [
     company: 'Meerkat Coding',
     period: 'mai/2024 – atual',
     icon: 'faSolidRobot',
-    achievements: ['Pipeline de OCR com agentes de IA.'],
+    achievements: ['Pipeline de OCR com **90+ tipos** de documentos.'],
     technologies: ['Python', 'LangGraph']
+  },
+  {
+    role: 'Monitor — Programação Web',
+    company: 'UTFPR',
+    period: 'Abr 2020 – Nov 2021',
+    icon: 'faSolidGraduationCap',
+    showOnSite: false,
+    includeInCv: true,
+    achievements: ['Apoiou alunos em fundamentos web.'],
+    technologies: ['HTML', 'CSS', 'JavaScript']
   }
 ]
 
@@ -37,10 +47,11 @@ describe('HomeExperience', () => {
     return fixture
   }
 
-  it('renders one button per role', async () => {
+  it('renders one button per visible role and excludes entries hidden from the site', async () => {
     const fixture = await setup()
     const buttons = (fixture.nativeElement as HTMLElement).querySelectorAll('.role')
     expect(buttons.length).toBe(1)
+    expect(buttons[0]?.getAttribute('aria-label')).toContain('Meerkat Coding')
   })
 
   it('opens the dialog with role details when a role is clicked', async () => {
@@ -52,5 +63,7 @@ describe('HomeExperience', () => {
     expect(dialog.open).toBe(true)
     expect(dialog.textContent).toContain('Meerkat Coding')
     expect(dialog.textContent).toContain('Pipeline de OCR')
+    expect(dialog.textContent).not.toContain('**')
+    expect(dialog.querySelector('strong')?.textContent).toBe('90+ tipos')
   })
 })
