@@ -4,6 +4,7 @@
   display: flex;
   padding: 0 $padding;
   .skills {
+    width: 100%;
     border-radius: $border-radius;
     background-color: $dark-green;
     padding: $padding;
@@ -26,6 +27,35 @@
       background-color: $green;
       border-radius: $radius-pill;
       flex: 1;
+    }
+
+    &__filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4em;
+      margin-bottom: 0.85em;
+    }
+
+    &__filter {
+      padding: 0.25em 0.75em;
+      border-radius: $radius-pill;
+      border: 0.14em solid $black-green;
+      color: $dark-purple;
+      font-size: 0.78em;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background-color 0.15s, color 0.15s, border-color 0.15s;
+
+      &:hover {
+        background-color: $black-green;
+        color: $neutral-50;
+      }
+
+      &[aria-pressed='true'] {
+        background-color: $dark-purple;
+        border-color: $dark-purple;
+        color: $green;
+      }
     }
 
     &__wrapper {

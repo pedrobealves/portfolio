@@ -90,6 +90,62 @@
           <context context-type="linenumber">3,4</context>
         </context-group>
       </trans-unit>
+      <trans-unit id="skillsFilterLabel" datatype="html">
+        <source>Filtrar habilidades por categoria</source>
+        <target>Filter skills by category</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/home/components/home-skills-wall/home-skills-wall.html</context>
+          <context context-type="linenumber">10,11</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="skillsFilterCore" datatype="html">
+        <source>Principais</source>
+        <target>Core</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/home/components/home-skills-wall/home-skills-wall.html</context>
+          <context context-type="linenumber">20,21</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="skillsFilterAi" datatype="html">
+        <source>IA &amp; LLMs</source>
+        <target>AI &amp; LLMs</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/home/components/home-skills-wall/home-skills-wall.html</context>
+          <context context-type="linenumber">29,30</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="skillsFilterBackend" datatype="html">
+        <source>Backend &amp; Arq.</source>
+        <target>Backend &amp; Arch.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/home/components/home-skills-wall/home-skills-wall.html</context>
+          <context context-type="linenumber">38,39</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="skillsFilterFrontend" datatype="html">
+        <source>Frontend</source>
+        <target>Frontend</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/home/components/home-skills-wall/home-skills-wall.html</context>
+          <context context-type="linenumber">47,48</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="skillsFilterCloud" datatype="html">
+        <source>Cloud &amp; DevOps</source>
+        <target>Cloud &amp; DevOps</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/home/components/home-skills-wall/home-skills-wall.html</context>
+          <context context-type="linenumber">56,57</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="skillsFilterAll" datatype="html">
+        <source>Todas</source>
+        <target>All</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/home/components/home-skills-wall/home-skills-wall.html</context>
+          <context context-type="linenumber">65,66</context>
+        </context-group>
+      </trans-unit>
       <trans-unit id="skillIconAlt" datatype="html">
         <source>Ícone da habilidade <x id="INTERPOLATION" equiv-text="{{ skill.name }}"/></source>
         <target><x id="INTERPOLATION" equiv-text="{{ skill.name }}"/> skill icon</target>

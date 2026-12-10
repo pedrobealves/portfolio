@@ -5,5 +5,6 @@ export type Skill = {
   logo?: string
   category?: SkillCategory
   cvLabel?: string
+  featured?: boolean
   includeInCv?: boolean
 }
