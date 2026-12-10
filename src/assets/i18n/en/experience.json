@@ -1,24 +1,57 @@
 [
   {
-    "role": "AI Engineer",
+    "role": "Software & AI Engineer",
     "company": "Meerkat Coding",
-    "period": "May 2024 – present",
+    "location": "Brazil (Remote, International Clients)",
+    "period": "May 2024 – Present",
     "icon": "faSolidRobot",
+    "includeInCv": true,
     "achievements": [
-      "Automated OCR pipeline (capture, classification, validation) for high-volume financial and identity documents, orchestrating AI agents with layered inference, async queues, retry/fallback and end-to-end observability — 100% accuracy on critical fields, >95% on inferred data, and -80% processing time.",
-      "Generative-AI application for executive meeting moderation: multi-agent system with streaming audio, cross-agent context, real-time summarization and structured persistence of the discussion."
+      "Architected a **5–7 stage** multimodal document-processing pipeline (n8n, Gemini 3.1/2.5 Pro, OAuth2 REST, AWS Elasticsearch) for a UK mortgage fintech, automating intake, classification, extraction, and validation across **90+ document types** at **~40K documents/week** with automated retry/fallback and **632-creditor** fuzzy matching.",
+      "Led engineering and production operations for a Brazilian scholarship nonprofit's selection platform (**25K+ applications**, **29K accounts**, **1.03 TB** resumable video uploads) on React, TypeScript, and Supabase/PostgreSQL (**171 tables**, **257 RLS policies**, **65 Edge Functions**, **20 integrations**), enforcing hash-locked/rollback-safe writes, **148 post-deploy invariants**, and k-anonymity-style privacy exports.",
+      "Directed delivery of a few-shot computer-vision counting POC (CountGD++, PyTorch/CUDA on AWS EC2 GPU, FastAPI, React 19, PostgreSQL 17, Terraform IaC) for industrial scaffolding (~900 SKUs), shipping **50 configured products** and **79 test deploys** in 1 month with in-memory RT-DETR facial blur (LGPD) and reducing internal benchmark error on primary frames from **5.8 → 1.6** pieces MAE (evaluating CountGD++ vs. SAM 3 and GeCo2).",
+      "Built an **81-node** multi-agent real-estate zoning and comps pipeline (n8n, Python, GPT-5.2, Supabase pgvector) combining ArcGIS spatial queries (**6 counties**), AI-navigated municipal ordinances (**71 jurisdictions**), and a **10.6K-chunk** hybrid vector RAG fallback to evaluate **1,040+ commercial properties** across **266 fields**.",
+      "Architected **FAQAI**, a multi-tenant omnichannel AI support platform (Next.js 16, TypeScript, Python, Trigger.dev v4, Pinecone RAG) with **41 API routes**, **9 async media/RAG pipelines**, tiered **OpenAI GPT-5 / Vertex AI Gemini** routing, self-hosted WhatsApp (Docker/PostgreSQL/Redis), Sentry monitoring, and a published Rollup React widget.",
+      "Engineered **Navi**, a real-time AI voice meeting moderator (Next.js 15, TypeScript, OpenAI Realtime WebSockets, Web Audio AudioWorklet) streaming dual **24 kHz PCM16** channels with wake-word handoff, **5 live function-calling tools**, GPT-4.1-nano turn routing, and Firebase/Firestore BFF auth on AWS Amplify."
     ],
-    "technologies": ["Python", "LangChain", "LangGraph", "LLMOps", "RAG", "FastAPI", "AWS", "Kubernetes"]
+    "technologies": [
+      "Python",
+      "FastAPI",
+      "TypeScript",
+      "OpenAI API",
+      "Google Gemini",
+      "PyTorch",
+      "Supabase",
+      "PostgreSQL",
+      "n8n",
+      "Trigger.dev",
+      "Terraform",
+      "AWS"
+    ]
   },
   {
-    "role": "Full Stack Engineer",
+    "role": "Full-Stack Software Engineer",
     "company": "Freelancer",
-    "period": "Nov 2019 – Nov 2023",
+    "location": "Paraná, Brazil (Remote)",
+    "period": "Mar 2019 – Dec 2023",
     "icon": "faSolidBriefcase",
+    "includeInCv": true,
     "achievements": [
-      "News portal with server-side rendering, in-memory caching and technical SEO — averaging 50K organic monthly visits.",
-      "Commercial site serving 200K+ monthly users, with distributed caching, lazy loading and end-to-end observability."
+      "Built and scaled **BlogMIL** (**200K+ users**) and **ng+** (**50K+ users**) end-to-end using React, Next.js, TypeScript, GraphQL, and headless CMS/API integrations.",
+      "Delivered production web platforms, REST APIs, and cloud deployments for multiple clients, owning architecture, UI implementation, and SEO/performance optimization."
     ],
-    "technologies": ["TypeScript", "Node.js", "NestJS", "React", "Next.js", "PostgreSQL"]
+    "technologies": ["TypeScript", "React", "Next.js", "Node.js", "NestJS", "GraphQL", "PostgreSQL"]
+  },
+  {
+    "role": "Teaching Assistant — Web Programming",
+    "company": "Universidade Tecnológica Federal do Paraná – UTFPR",
+    "location": "Paraná, Brazil",
+    "period": "Apr 2020 – Nov 2021",
+    "icon": "faSolidGraduationCap",
+    "includeInCv": true,
+    "achievements": [
+      "Mentored undergraduate students in HTML, CSS, JavaScript, and web fundamentals, authoring hands-on examples, exercises, and study materials."
+    ],
+    "technologies": ["HTML", "CSS", "JavaScript"]
   }
 ]

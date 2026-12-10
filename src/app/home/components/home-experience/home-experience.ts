@@ -1,6 +1,6 @@
 import { ChangeDetectionStrategy, Component, inject, signal } from '@angular/core'
 import { NgIconComponent, provideIcons, provideNgIconsConfig } from '@ng-icons/core'
-import { faSolidRobot, faSolidBriefcase } from '@ng-icons/font-awesome/solid'
+import { faSolidBriefcase, faSolidGraduationCap, faSolidRobot } from '@ng-icons/font-awesome/solid'
 import { Card } from '../../../shared/card/card'
 import { CardHeader } from '../../../shared/card-header/card-header'
 import { CardButton } from '../../../shared/card-button/card-button'
@@ -8,11 +8,28 @@ import { DetailDialog } from '../../../shared/detail-dialog/detail-dialog'
 import { Experience } from '../../models/experience'
 import { PortfolioContent } from '../../portfolio-content'
 
+type AchievementSegment = {
+  text: string
+  bold: boolean
+}
+
+function parseBoldSegments(text: string): AchievementSegment[] {
+  return text
+    .split(/(\*\*[^*]+\*\*)/g)
+    .filter((part) => part.length > 0)
+    .map((part) => {
+      if (part.startsWith('**') && part.endsWith('**')) {
+        return { text: part.slice(2, -2), bold: true }
+      }
+      return { text: part, bold: false }
+    })
+}
+
 @Component({
   selector: 'app-home-experience',
   standalone: true,
   imports: [Card, CardHeader, CardButton, DetailDialog, NgIconComponent],
-  viewProviders: [provideIcons({ faSolidRobot, faSolidBriefcase })],
+  viewProviders: [provideIcons({ faSolidRobot, faSolidBriefcase, faSolidGraduationCap })],
   providers: [provideNgIconsConfig({ size: '2.4em' })],
   templateUrl: './home-experience.html',
   styleUrl: './home-experience.scss',
@@ -21,4 +38,5 @@ import { PortfolioContent } from '../../portfolio-content'
 export class HomeExperience {
   protected experiences = inject(PortfolioContent).experiences
   protected selected = signal<Experience | null>(null)
+  protected readonly formatAchievement = parseBoldSegments
 }

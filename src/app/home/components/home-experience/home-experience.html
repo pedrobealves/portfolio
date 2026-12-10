@@ -27,7 +27,11 @@
   <p class="detail__period">{{ experience.period }}</p>
   <ul class="detail__list">
     @for (achievement of experience.achievements; track achievement) {
-    <li>{{ achievement }}</li>
+    <li>
+      @for (segment of formatAchievement(achievement); track $index) {
+      @if (segment.bold) {<strong>{{ segment.text }}</strong>} @else {{{ segment.text }}}
+      }
+    </li>
     }
   </ul>
   <p class="detail__tech">{{ experience.technologies.join(' · ') }}</p>

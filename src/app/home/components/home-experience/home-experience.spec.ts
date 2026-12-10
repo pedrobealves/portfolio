@@ -11,7 +11,7 @@ const EXPERIENCE = [
     company: 'Meerkat Coding',
     period: 'mai/2024 – atual',
     icon: 'faSolidRobot',
-    achievements: ['Pipeline de OCR com agentes de IA.'],
+    achievements: ['Pipeline de OCR com **90+ tipos** de documentos.'],
     technologies: ['Python', 'LangGraph']
   }
 ]
@@ -52,5 +52,7 @@ describe('HomeExperience', () => {
     expect(dialog.open).toBe(true)
     expect(dialog.textContent).toContain('Meerkat Coding')
     expect(dialog.textContent).toContain('Pipeline de OCR')
+    expect(dialog.textContent).not.toContain('**')
+    expect(dialog.querySelector('strong')?.textContent).toBe('90+ tipos')
   })
 })
