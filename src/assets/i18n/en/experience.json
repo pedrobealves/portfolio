@@ -48,6 +48,7 @@
     "location": "Paraná, Brazil",
     "period": "Apr 2020 – Nov 2021",
     "icon": "faSolidGraduationCap",
+    "showOnSite": false,
     "includeInCv": true,
     "achievements": [
       "Mentored undergraduate students in HTML, CSS, JavaScript, and web fundamentals, authoring hands-on examples, exercises, and study materials."

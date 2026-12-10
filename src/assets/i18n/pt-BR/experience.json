@@ -48,6 +48,7 @@
     "location": "Paraná, Brasil",
     "period": "Abr 2020 – Nov 2021",
     "icon": "faSolidGraduationCap",
+    "showOnSite": false,
     "includeInCv": true,
     "achievements": [
       "Apoiou alunos de graduação em HTML, CSS, JavaScript e fundamentos web, criando exemplos práticos, exercícios e materiais de estudo."

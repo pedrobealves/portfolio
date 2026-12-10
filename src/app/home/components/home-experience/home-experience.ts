@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component, inject, signal } from '@angular/core'
+import { ChangeDetectionStrategy, Component, computed, inject, signal } from '@angular/core'
 import { NgIconComponent, provideIcons, provideNgIconsConfig } from '@ng-icons/core'
 import { faSolidBriefcase, faSolidGraduationCap, faSolidRobot } from '@ng-icons/font-awesome/solid'
 import { Card } from '../../../shared/card/card'
@@ -36,7 +36,10 @@ function parseBoldSegments(text: string): AchievementSegment[] {
   changeDetection: ChangeDetectionStrategy.OnPush
 })
 export class HomeExperience {
-  protected experiences = inject(PortfolioContent).experiences
+  private readonly experiences = inject(PortfolioContent).experiences
+  protected readonly visibleExperiences = computed(() =>
+    this.experiences.value().filter((experience) => experience.showOnSite !== false)
+  )
   protected selected = signal<Experience | null>(null)
   protected readonly formatAchievement = parseBoldSegments
 }

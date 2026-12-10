@@ -1,7 +1,7 @@
 <app-card>
   <app-card-header title="Experiência" i18n-title="@@experienceTitle" icon="faSolidBriefcase" />
   <div class="container">
-    @for (experience of experiences.value(); track experience.company) {
+    @for (experience of visibleExperiences(); track experience.company) {
     <app-card-button>
       <button
         type="button"
