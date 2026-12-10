@@ -5,12 +5,12 @@ import { TestBed } from '@angular/core/testing'
 import { Skill } from '../../models/skill'
 import { HomeSkillsWall } from './home-skills-wall'
 
-const CATEGORIZED_SKILLS: Skill[] = [
+const CURATED_SKILLS: Skill[] = [
   { name: 'React', category: 'frontend' },
-  { name: 'OpenAI API', category: 'ai', featured: true },
+  { name: 'AWS', category: 'cloud', featured: true },
   { name: 'Systems Design', category: 'backend', featured: true },
   { name: 'Docker', category: 'cloud' },
-  { name: 'AWS', category: 'cloud', featured: true }
+  { name: 'OpenAI API', category: 'ai', featured: true }
 ]
 
 describe('HomeSkillsWall', () => {
@@ -41,54 +41,14 @@ describe('HomeSkillsWall', () => {
     expect(img.style.display).toBe('none')
   })
 
-  it('shows featured skills by default prioritized by AI and architecture first', async () => {
-    const fixture = await setup(CATEGORIZED_SKILLS)
-    const tags = Array.from(
-      (fixture.nativeElement as HTMLElement).querySelectorAll('.skills__tag')
-    ).map((el) => el.textContent?.trim())
+  it('renders only curated featured skills prioritized by AI and architecture without filter buttons', async () => {
+    const fixture = await setup(CURATED_SKILLS)
+    const root = fixture.nativeElement as HTMLElement
+    const tags = Array.from(root.querySelectorAll('.skills__tag')).map((el) =>
+      el.textContent?.trim()
+    )
 
     expect(tags).toEqual(['OpenAI API', 'Systems Design', 'AWS'])
-  })
-
-  it('filters skills by category and shows all prioritized skills when All is selected', async () => {
-    const fixture = await setup(CATEGORIZED_SKILLS)
-    const root = fixture.nativeElement as HTMLElement
-    const buttons = Array.from(root.querySelectorAll<HTMLButtonElement>('.skills__filter'))
-
-    const frontendButton = buttons.find((button) => button.textContent?.trim() === 'Frontend')
-    frontendButton?.click()
-    fixture.detectChanges()
-
-    expect(frontendButton?.getAttribute('aria-pressed')).toBe('true')
-    const frontendTags = Array.from(root.querySelectorAll('.skills__tag')).map((el) =>
-      el.textContent?.trim()
-    )
-    expect(frontendTags).toEqual(['React'])
-
-    const allButton = buttons.find((button) => button.textContent?.trim() === 'Todas')
-    allButton?.click()
-    fixture.detectChanges()
-
-    const allTags = Array.from(root.querySelectorAll('.skills__tag')).map((el) =>
-      el.textContent?.trim()
-    )
-    expect(allTags).toEqual(['OpenAI API', 'Systems Design', 'AWS', 'Docker', 'React'])
-  })
-
-  it('moves focus across filter buttons with arrow, Home, and End keys', async () => {
-    const fixture = await setup(CATEGORIZED_SKILLS)
-    const root = fixture.nativeElement as HTMLElement
-    const group = root.querySelector('.skills__filters') as HTMLElement
-    const buttons = Array.from(root.querySelectorAll<HTMLButtonElement>('.skills__filter'))
-
-    buttons[0]?.focus()
-    group.dispatchEvent(new KeyboardEvent('keydown', { key: 'ArrowRight', bubbles: true }))
-    expect(document.activeElement).toBe(buttons[1])
-
-    group.dispatchEvent(new KeyboardEvent('keydown', { key: 'End', bubbles: true }))
-    expect(document.activeElement).toBe(buttons[buttons.length - 1])
-
-    group.dispatchEvent(new KeyboardEvent('keydown', { key: 'Home', bubbles: true }))
-    expect(document.activeElement).toBe(buttons[0])
+    expect(root.querySelectorAll('button')).toHaveLength(0)
   })
 })
