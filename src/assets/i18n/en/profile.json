@@ -11,12 +11,18 @@
     { "name": "English", "level": "Fluent" }
   ],
   "socialLinks": [
-    { "name": "github", "icon": "faBrandGithub", "href": "https://github.com/pedrobealves" },
-    { "name": "twitter", "icon": "faBrandXTwitter", "href": "https://twitter.com/pedrobealves" },
+    { "name": "github", "icon": "faBrandGithub", "href": "https://github.com/pedrobealves", "label": "GitHub" },
+    {
+      "name": "whatsapp",
+      "icon": "faBrandWhatsapp",
+      "href": "https://wa.me/5543991827934?text=Hi%20Pedro%2C%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20connect.",
+      "label": "Chat with Pedro on WhatsApp"
+    },
     {
       "name": "linkedin",
       "icon": "faBrandLinkedinIn",
-      "href": "https://www.linkedin.com/in/pedro-bernardi-alves/"
+      "href": "https://www.linkedin.com/in/pedro-bernardi-alves/",
+      "label": "LinkedIn"
     }
   ]
 }

@@ -19,6 +19,7 @@ type CliOptions = {
   locales: Locale[]
   tailorPath?: string
   outPath?: string
+  site: boolean
   validate: boolean
   chromePath?: string
 }
@@ -40,6 +41,7 @@ export function parseCliArgs(argv: string[]): CliOptions {
   let locales: Locale[] = ['en']
   let tailorPath: string | undefined
   let outPath: string | undefined
+  let site = false
   let validate = true
   let chromePath: string | undefined
 
@@ -72,6 +74,10 @@ export function parseCliArgs(argv: string[]): CliOptions {
       index += 1
       continue
     }
+    if (arg === '--site') {
+      site = true
+      continue
+    }
     if (arg === '--no-validate') {
       validate = false
       continue
@@ -88,7 +94,7 @@ export function parseCliArgs(argv: string[]): CliOptions {
     throw new Error(`Unknown CLI argument: ${arg}`)
   }
 
-  return { locales, tailorPath, outPath, validate, chromePath }
+  return { locales, tailorPath, outPath, site, validate, chromePath }
 }
 
 async function resolveChromeBinary(explicitPath?: string): Promise<string> {
@@ -118,11 +124,15 @@ function resolveOutputPath(
   rootDir: string,
   locale: Locale,
   totalLocales: number,
+  site: boolean,
   customOut?: string
 ): string {
   const defaultFilename = LOCALE_COPY[locale].defaultFilename
   if (!customOut) {
-    return path.join(rootDir, 'dist', 'cv', defaultFilename)
+    const baseDir = site
+      ? path.join(rootDir, 'src', 'assets', 'cv')
+      : path.join(rootDir, 'dist', 'cv')
+    return path.join(baseDir, defaultFilename)
   }
   if (totalLocales > 1 || !customOut.toLowerCase().endsWith('.pdf')) {
     return path.join(customOut, defaultFilename)
@@ -181,7 +191,13 @@ async function buildSingleLocale(
   }
 
   const html = renderCvHtml(doc)
-  const outputPath = resolveOutputPath(rootDir, locale, options.locales.length, options.outPath)
+  const outputPath = resolveOutputPath(
+    rootDir,
+    locale,
+    options.locales.length,
+    options.site,
+    options.outPath
+  )
   await renderPdfWithChrome(chromeBinary, html, outputPath)
 
   const copy = LOCALE_COPY[locale]

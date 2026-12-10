@@ -3,9 +3,12 @@
     <div class="slider__wrapper">
       <div class="slider__wrapper-bg"></div>
       <div class="slider__wrapper-btn">
-        @if (profile.value(); as profile) {
-        <a [href]="'mailto:' + profile.email" app-button i18n="@@contactCta">Contato</a>
-        }
+        <a [href]="cvAsset.href" [attr.download]="cvAsset.filename" app-button>
+          <span class="download-cta">
+            <ng-icon name="faSolidDownload" aria-hidden="true" />
+            <span i18n="@@downloadCvCta">Baixar CV</span>
+          </span>
+        </a>
       </div>
     </div>
   </div>

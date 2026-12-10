@@ -9,7 +9,7 @@ import {
   provideNgIconsConfig
 } from '@ng-icons/core'
 import {
-  faBrandXTwitter,
+  faBrandWhatsapp,
   faBrandGithub,
   faBrandLinkedinIn
 } from '@ng-icons/font-awesome/brands'
@@ -23,7 +23,7 @@ import {
         NgIconComponent
     ],
     viewProviders: [
-        provideIcons({ faBrandXTwitter, faBrandGithub, faBrandLinkedinIn })
+        provideIcons({ faBrandWhatsapp, faBrandGithub, faBrandLinkedinIn })
     ],
     providers: [
         provideNgIconsConfig({

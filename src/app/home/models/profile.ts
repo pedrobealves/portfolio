@@ -2,6 +2,7 @@ export type SocialLink = {
   name: string
   href: string
   icon: string
+  label?: string
 }
 
 export type SpokenLanguage = {

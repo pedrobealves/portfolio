@@ -9,6 +9,7 @@
     "test": "ng test",
     "test:cv": "vitest run scripts/cv",
     "cv:build": "node scripts/cv/build.ts",
+    "cv:build:site": "node scripts/cv/build.ts --lang all --site",
     "lint": "ng lint"
   },
   "private": true,

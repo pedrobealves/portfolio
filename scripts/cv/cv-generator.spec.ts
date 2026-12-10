@@ -269,12 +269,14 @@ describe('PDF audit parsers and CLI arguments', () => {
       locales: ['en'],
       tailorPath: undefined,
       outPath: undefined,
+      site: false,
       validate: true,
       chromePath: undefined
     })
 
-    const parsed = parseCliArgs(['--lang', 'all', '--no-validate', '--out', 'dist/custom'])
+    const parsed = parseCliArgs(['--lang', 'all', '--site', '--no-validate', '--out', 'dist/custom'])
     expect(parsed.locales).toEqual(['en', 'pt-BR'])
+    expect(parsed.site).toBe(true)
     expect(parsed.validate).toBe(false)
     expect(parsed.outPath).toBe(path.resolve('dist/custom'))
   })
