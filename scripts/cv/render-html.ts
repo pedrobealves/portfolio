@@ -59,13 +59,18 @@ function renderExperienceEntry(entry: CvExperienceEntry): string {
 }
 
 function renderEducationEntry(entry: CvEducationEntry): string {
+  const gpaHtml = entry.gpa
+    ? `<span class="title-sep"> | </span><span class="entry-gpa">${escapeHtml(entry.gpa)}</span>`
+    : ''
+
   return `      <article class="entry entry--compact">
-        <div class="entry-header">
+        <div class="entry-header entry-header--tight">
           <div class="entry-title">
-            <strong>${escapeHtml(entry.institution)}</strong><span class="title-sep"> | </span><em>${escapeHtml(entry.degreeTitle)}</em>
+            <strong>${escapeHtml(entry.institution)}</strong>
           </div>
           <div class="entry-meta">${renderMeta(entry.location, entry.period)}</div>
         </div>
+        <div class="entry-subtitle"><em>${escapeHtml(entry.degreeTitle)}</em>${gpaHtml}</div>
       </article>`
 }
 
@@ -204,6 +209,26 @@ body {
   align-items: baseline;
   gap: 8pt;
   margin-bottom: 2.4pt;
+}
+
+.entry-header--tight {
+  margin-bottom: 1pt;
+}
+
+.entry-subtitle {
+  font-size: 9.15pt;
+  line-height: 1.25;
+  color: #111111;
+}
+
+.entry-subtitle em {
+  font-style: italic;
+  color: #111111;
+}
+
+.entry-gpa {
+  font-style: normal;
+  color: #3f3f46;
 }
 
 .entry-title {
