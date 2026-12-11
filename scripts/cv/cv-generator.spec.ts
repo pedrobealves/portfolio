@@ -33,6 +33,10 @@ describe('loadCvDocument', () => {
     ])
     expect(doc.experiences.map((entry) => entry.company)).toContain('Meerkat Coding')
     expect(doc.educations).toHaveLength(2)
+    expect(doc.educations[0]?.period).toBe('Apr 2026 – Expected Jan 2028')
+    expect(doc.educations[0]?.gpa).toBeUndefined()
+    expect(doc.educations[1]?.period).toBe('Mar 2017 – Jul 2025')
+    expect(doc.educations[1]?.gpa).toBe('GPA: 8.5/10')
     expect(doc.projects.map((project) => project.title)).toContain('Circulogi (B.Sc. Thesis)')
     expect(doc.skillRows.map((row) => row.key)).toEqual([
       'ai',
@@ -58,6 +62,9 @@ describe('loadCvDocument', () => {
       expect(doc.phone).toBe('+55 (43) 99182-7934')
       expect(doc.contactLinks.map((link) => link.label)).toContain('Portfólio')
       expect(doc.contactLinks.map((link) => link.label)).toContain('+55 (43) 99182-7934')
+      expect(doc.educations[0]?.period).toBe('Abr 2026 – Previsto Jan 2028')
+      expect(doc.educations[1]?.period).toBe('Mar 2017 – Jul 2025')
+      expect(doc.educations[1]?.gpa).toBe('CR: 0,85')
       expect(doc.skillRows.map((row) => row.label)).toEqual([
         'IA e LLMs',
         'Arquitetura e Backend',
@@ -230,6 +237,9 @@ describe('renderCvHtml and formatInlineBold', () => {
     expect(html).toContain('+55 (43) 99182-7934')
     expect(html).toContain('EXPERIENCE')
     expect(html).toContain('EDUCATION')
+    expect(html).toContain('Apr 2026 – Expected Jan 2028')
+    expect(html).toContain('Mar 2017 – Jul 2025')
+    expect(html).toContain('GPA: 8.5/10')
     expect(html).toContain('PROJECTS AND AWARDS')
     expect(html).toContain('SKILLS')
     expect(html).toContain('<strong>5–7 stage</strong>')
@@ -304,7 +314,8 @@ function createSampleDocument(overrides: Partial<CvDocument> = {}): CvDocument {
         institution: 'UTFPR',
         degreeTitle: 'B.Sc. in Computer Engineering',
         location: 'Brazil',
-        period: '2017 – 2025'
+        period: 'Mar 2017 – Jul 2025',
+        gpa: 'GPA: 8.5/10'
       }
     ],
     projects: [],

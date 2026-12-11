@@ -171,6 +171,9 @@ export function validateCvDocument(doc: CvDocument): ValidationResult {
     scanText(edu.degreeTitle, `${prefix}.degreeTitle`, errors, warnings)
     scanText(edu.location, `${prefix}.location`, errors, warnings)
     scanText(edu.period, `${prefix}.period`, errors, warnings)
+    if (edu.gpa) {
+      scanText(edu.gpa, `${prefix}.gpa`, errors, warnings)
+    }
   })
 
   doc.projects.forEach((project, projectIndex) => {

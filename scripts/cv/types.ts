@@ -44,6 +44,7 @@ export type RawEducation = {
   start: string
   end?: string
   location?: string
+  gpa?: string
   cvTitle?: string
   cvPeriod?: string
   includeInCv?: boolean
@@ -92,6 +93,7 @@ export type CvEducationEntry = {
   degreeTitle: string
   location: string
   period: string
+  gpa?: string
 }
 
 export type CvProjectEntry = {
