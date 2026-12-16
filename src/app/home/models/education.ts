@@ -6,6 +6,7 @@ export type Education = {
   start: string
   end?: string
   location?: string
+  gpa?: string
   cvTitle?: string
   cvPeriod?: string
   includeInCv?: boolean

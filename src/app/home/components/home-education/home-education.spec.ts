@@ -8,12 +8,22 @@ import { HomeEducation } from './home-education'
 const EDUCATION = [
   {
     name: 'Pós-graduação em IA Generativa Aplicada',
-    degree: 'Especialização',
+    degree: 'Especialização (Lato Sensu)',
     institution: 'UTFPR',
-    start: '2026',
-    end: '2028',
-    logo: 'assets/images/utfpr.svg',
+    start: 'Abr 2026',
+    end: 'Previsto Jan 2028',
+    logo: 'assets/images/pos-utfpr.svg',
     description: 'Ciclo completo de IA generativa.'
+  },
+  {
+    name: 'Bacharelado em Engenharia de Computação',
+    degree: 'Graduação',
+    institution: 'UTFPR',
+    start: 'Mar 2017',
+    end: 'Jul 2025',
+    gpa: 'CR: 0,85',
+    logo: 'assets/images/utfpr.svg',
+    description: 'Formação em software, hardware e sistemas integrados.'
   }
 ]
 
@@ -41,17 +51,29 @@ describe('HomeEducation', () => {
   it('renders one button per education', async () => {
     const fixture = await setup()
     const buttons = (fixture.nativeElement as HTMLElement).querySelectorAll('.course')
-    expect(buttons.length).toBe(1)
+    expect(buttons.length).toBe(2)
   })
 
-  it('opens the dialog with the course description when a logo is clicked', async () => {
+  it('opens the dialog with the course period and description when a logo is clicked', async () => {
     const fixture = await setup()
-    const logo = (fixture.nativeElement as HTMLElement).querySelector('.course') as HTMLButtonElement
-    logo.click()
+    const logos = (fixture.nativeElement as HTMLElement).querySelectorAll<HTMLButtonElement>('.course')
+    logos[0].click()
     fixture.detectChanges()
     const dialog = (fixture.nativeElement as HTMLElement).querySelector('dialog') as HTMLDialogElement
     expect(dialog.open).toBe(true)
     expect(dialog.textContent).toContain('IA Generativa')
-    expect(dialog.textContent).toContain('2026')
+    expect(dialog.textContent).toContain('Abr 2026 – Previsto Jan 2028')
+    expect(dialog.textContent).not.toContain('CR:')
+  })
+
+  it('displays GPA/CR in the period line when provided', async () => {
+    const fixture = await setup()
+    const logos = (fixture.nativeElement as HTMLElement).querySelectorAll<HTMLButtonElement>('.course')
+    logos[1].click()
+    fixture.detectChanges()
+    const dialog = (fixture.nativeElement as HTMLElement).querySelector('dialog') as HTMLDialogElement
+    expect(dialog.open).toBe(true)
+    expect(dialog.textContent).toContain('Mar 2017 – Jul 2025')
+    expect(dialog.textContent).toContain('CR: 0,85')
   })
 })

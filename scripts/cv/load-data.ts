@@ -135,12 +135,16 @@ function normalizeExperiences(rawExperiences: RawExperience[]): CvExperienceEntr
 function normalizeEducations(rawEducations: RawEducation[]): CvEducationEntry[] {
   return rawEducations
     .filter((entry) => entry.includeInCv !== false)
-    .map((entry) => ({
-      institution: entry.institutionFull ?? entry.institution,
-      degreeTitle: entry.cvTitle ?? entry.name,
-      location: entry.location ?? '',
-      period: entry.cvPeriod ?? (entry.end ? `${entry.start} – ${entry.end}` : entry.start)
-    }))
+    .map((entry) => {
+      const gpa = entry.gpa?.trim() || undefined
+      return {
+        institution: entry.institutionFull ?? entry.institution,
+        degreeTitle: entry.cvTitle ?? entry.name,
+        location: entry.location ?? '',
+        period: entry.cvPeriod ?? (entry.end ? `${entry.start} – ${entry.end}` : entry.start),
+        ...(gpa ? { gpa } : {})
+      }
+    })
 }
 
 function normalizeProjects(rawProjects: RawProject[]): CvProjectEntry[] {
