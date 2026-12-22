@@ -15,11 +15,13 @@ import { HomeSkillsWall } from '../home-skills-wall/home-skills-wall'
         HomeSkillsWall
     ],
     template: `
-    <app-home-header />
-    <app-home-avatar />
-    <div class="controls">
-      <app-home-contact />
-      <app-home-language />
+    <div class="hero-module">
+      <app-home-header />
+      <app-home-avatar />
+      <div class="controls">
+        <app-home-contact />
+        <app-home-language />
+      </div>
     </div>
     <app-home-skills-wall />
   `,

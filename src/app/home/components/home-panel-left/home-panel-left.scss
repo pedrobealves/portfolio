@@ -8,6 +8,10 @@
   position: relative;
   padding: $padding 0;
 
+  .hero-module {
+    display: contents;
+  }
+
   .controls {
     display: flex;
     gap: $padding;
@@ -15,6 +19,25 @@
 
     app-home-contact {
       flex: 1;
+    }
+  }
+
+  @media screen and (max-width: 991px) {
+    display: contents;
+
+    .hero-module {
+      display: flex;
+      flex-direction: column;
+      gap: $padding;
+      width: 100%;
+      background-color: $green;
+      border-radius: $border-radius;
+      padding: $padding 0;
+      order: 1;
+    }
+
+    app-home-skills-wall {
+      order: 4;
     }
   }
 }
