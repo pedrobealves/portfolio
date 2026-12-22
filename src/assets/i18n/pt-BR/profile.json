@@ -1,9 +1,9 @@
 {
   "name": "Pedro Bernardi",
   "user": "pedrobealves",
-  "description": "Engenheiro de Software e IA · IA Generativa, Agentes de IA e Arquitetura de Software",
+  "description": "Engenheiro de IA · Arquitetura de software",
   "email": "hello@pedrobernardi.com",
-  "portfolioUrl": "https://pedrobernardi.com",
+  "portfolioUrl": "https://pedrobernardi.com/",
   "location": "Paraná, Brasil (Remoto)",
   "repository": "https://github.com/pedrobealves/portfolio",
   "languages": [
@@ -15,7 +15,7 @@
     {
       "name": "whatsapp",
       "icon": "faBrandWhatsapp",
-      "href": "https://wa.me/5543991827934?text=Ol%C3%A1%20Pedro%2C%20vi%20seu%20portf%C3%B3lio%20e%20gostaria%20de%20conversar.",
+      "href": "https://wa.me/5543991827934?text=Ol%C3%A1%2C%20Pedro!%20Vi%20seu%20portf%C3%B3lio%20e%20gostaria%20de%20conversar%20sobre%20um%20projeto%20ou%20uma%20oportunidade.",
       "label": "Conversar com Pedro no WhatsApp"
     },
     {

@@ -1,5 +1,5 @@
 <app-card>
-  <app-card-header title="Educação" i18n-title="@@educationTitle" icon="remixGraduationCapFill" />
+  <app-card-header title="Formação" i18n-title="@@educationTitle" icon="remixGraduationCapFill" />
   <div class="container">
     @for (education of educations.value(); track education.name) {
     <app-card-button>
@@ -10,7 +10,7 @@
         [attr.aria-label]="education.name"
         (click)="selected.set(education)"
       >
-        <img [src]="education.logo" [alt]="education.institution" class="course__logo" />
+        <img [src]="education.logo" alt="" aria-hidden="true" class="course__logo" />
       </button>
     </app-card-button>
     }

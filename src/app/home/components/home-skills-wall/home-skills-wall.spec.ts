@@ -51,4 +51,18 @@ describe('HomeSkillsWall', () => {
     expect(tags).toEqual(['OpenAI API', 'Systems Design', 'AWS'])
     expect(root.querySelectorAll('button')).toHaveLength(0)
   })
+
+  it('orders featured skills by explicit priority when provided', async () => {
+    const fixture = await setup([
+      { name: 'OpenAI API', category: 'ai', featured: true, priority: 3 },
+      { name: 'Python', category: 'backend', featured: true, priority: 2 },
+      { name: 'AI Agents', category: 'ai', featured: true, priority: 1 }
+    ])
+    const root = fixture.nativeElement as HTMLElement
+    const tags = Array.from(root.querySelectorAll('.skills__tag')).map((el) =>
+      el.textContent?.trim()
+    )
+
+    expect(tags).toEqual(['AI Agents', 'Python', 'OpenAI API'])
+  })
 })

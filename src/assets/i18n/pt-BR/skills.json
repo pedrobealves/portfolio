@@ -1,91 +1,130 @@
 [
   {
-    "name": "OpenAI API",
-    "logo": "openai",
-    "category": "ai",
-    "cvLabel": "OpenAI API (Realtime, Responses)",
-    "featured": true
-  },
-  {
-    "name": "Google Gemini",
-    "logo": "googlegemini",
-    "category": "ai",
-    "cvLabel": "Google Gemini / Vertex AI",
-    "featured": true
-  },
-  {
-    "name": "Anthropic Claude",
-    "logo": "anthropic",
-    "category": "ai",
-    "featured": true
-  },
-  {
     "name": "Agentes de IA",
     "category": "ai",
-    "cvLabel": "Agentes de IA e Sistemas Multi-Agente",
-    "featured": true
+    "cvLabel": "Agentes de IA e sistemas multiagente",
+    "featured": true,
+    "priority": 1
   },
   {
     "name": "RAG",
     "category": "ai",
-    "cvLabel": "RAG / Busca Híbrida (pgvector, Pinecone)",
-    "featured": true
+    "cvLabel": "RAG / Busca híbrida (pgvector, Pinecone)",
+    "featured": true,
+    "priority": 2
   },
-  { "name": "LangGraph", "category": "ai", "featured": true },
-  { "name": "LangChain", "category": "ai", "featured": true },
-  { "name": "MCP", "logo": "modelcontextprotocol", "category": "ai", "featured": true },
-  { "name": "LLMOps", "category": "ai", "featured": true },
-  { "name": "Fine-Tuning", "category": "ai", "cvLabel": "Fine-Tuning (LoRA/PEFT)", "featured": true },
-  { "name": "Prompt Engineering", "category": "ai", "featured": true },
-  { "name": "PyTorch", "category": "ai", "cvLabel": "PyTorch / CUDA", "featured": true },
-
-  { "name": "Systems Design", "category": "backend", "featured": true },
-  { "name": "Sistemas Distribuídos", "category": "backend", "featured": true },
-  { "name": "Microsserviços", "category": "backend", "featured": true },
-  { "name": "Python", "category": "backend", "featured": true },
-  { "name": "FastAPI", "category": "backend", "featured": true },
-  { "name": "TypeScript", "category": "backend", "featured": true },
-  { "name": "Node.js", "logo": "nodedotjs", "category": "backend", "featured": true },
-  { "name": "NestJS", "category": "backend", "featured": true },
-  { "name": "PostgreSQL", "category": "backend", "featured": true },
-  { "name": "Supabase", "category": "backend", "cvLabel": "Supabase (RLS)", "featured": true },
-  { "name": "Redis", "category": "backend", "featured": true },
-  { "name": "n8n", "category": "backend", "featured": true },
-  { "name": "Rust", "category": "backend", "cvLabel": "Rust / WebAssembly", "featured": true },
-  { "name": "Express", "category": "backend" },
-  { "name": "Firebase", "category": "backend", "cvLabel": "Firebase / Firestore" },
-  { "name": "AWS Elasticsearch", "logo": "elasticsearch", "category": "backend" },
-  { "name": "Trigger.dev", "logo": "triggerdotdev", "category": "backend" },
-
-  { "name": "React", "category": "frontend", "featured": true },
-  { "name": "Next.js", "logo": "nextdotjs", "category": "frontend", "featured": true },
-  { "name": "Angular", "category": "frontend", "featured": true },
-  { "name": "Vue", "logo": "vuedotjs", "category": "frontend", "featured": true },
-  { "name": "Tailwind CSS", "logo": "tailwindcss", "category": "frontend" },
-  { "name": "TanStack Query", "logo": "reactquery", "category": "frontend" },
-  { "name": "WebSockets", "category": "frontend" },
-  { "name": "Web Audio API", "category": "frontend" },
-  { "name": "Playwright", "category": "frontend" },
-  { "name": "Vitest", "category": "frontend", "featured": true },
-
+  { "name": "Python", "category": "backend", "featured": true, "priority": 3 },
+  { "name": "TypeScript", "category": "backend", "featured": true, "priority": 4 },
+  {
+    "name": "Arquitetura de software",
+    "category": "backend",
+    "featured": true,
+    "priority": 5
+  },
   {
     "name": "AWS",
     "logo": "amazonwebservices",
     "category": "cloud",
     "cvLabel": "AWS (EC2 GPU, RDS, S3, SQS, Amplify, IAM, CloudWatch)",
-    "featured": true
+    "featured": true,
+    "priority": 6
   },
+  { "name": "PostgreSQL", "category": "backend", "featured": true, "priority": 7 },
+  {
+    "name": "PyTorch",
+    "category": "ai",
+    "cvLabel": "PyTorch / CUDA",
+    "featured": true,
+    "priority": 8
+  },
+  {
+    "name": "CUDA",
+    "logo": "nvidia",
+    "category": "ai",
+    "featured": true,
+    "includeInCv": false,
+    "priority": 9
+  },
+  { "name": "FastAPI", "category": "backend", "featured": true, "priority": 10 },
+  {
+    "name": "OpenAI API",
+    "logo": "openai",
+    "category": "ai",
+    "cvLabel": "OpenAI API (Realtime, Responses)",
+    "featured": true,
+    "priority": 11
+  },
+  {
+    "name": "Gemini",
+    "logo": "googlegemini",
+    "category": "ai",
+    "cvLabel": "Google Gemini / Vertex AI",
+    "featured": true,
+    "priority": 12
+  },
+  { "name": "Docker", "category": "cloud", "featured": true, "priority": 13 },
+  { "name": "Projeto de sistemas", "category": "backend", "featured": true, "priority": 14 },
+  {
+    "name": "Supabase",
+    "category": "backend",
+    "cvLabel": "Supabase (RLS)",
+    "featured": true,
+    "priority": 15
+  },
+  { "name": "Terraform", "category": "cloud", "featured": true, "priority": 16 },
+  { "name": "LangGraph", "category": "ai", "featured": true, "priority": 17 },
+  { "name": "LangChain", "category": "ai", "featured": true, "priority": 18 },
+  {
+    "name": "Anthropic Claude",
+    "logo": "anthropic",
+    "category": "ai",
+    "featured": true,
+    "priority": 19
+  },
+  { "name": "Sistemas distribuídos", "category": "backend", "featured": true, "priority": 20 },
+  { "name": "Node.js", "logo": "nodedotjs", "category": "backend", "featured": true, "priority": 21 },
+  { "name": "NestJS", "category": "backend", "featured": true, "priority": 22 },
+  { "name": "Redis", "category": "backend", "featured": true, "priority": 23 },
+  { "name": "React", "category": "frontend", "featured": true, "priority": 24 },
+  { "name": "Next.js", "logo": "nextdotjs", "category": "frontend", "featured": true, "priority": 25 },
+  { "name": "Angular", "category": "frontend", "featured": true, "priority": 26 },
+  { "name": "Vue", "logo": "vuedotjs", "category": "frontend", "featured": true, "priority": 27 },
+  {
+    "name": "Rust",
+    "category": "backend",
+    "cvLabel": "Rust / WebAssembly",
+    "featured": true,
+    "priority": 28
+  },
+  {
+    "name": "GitHub Actions",
+    "logo": "githubactions",
+    "category": "cloud",
+    "featured": true,
+    "priority": 29
+  },
+  { "name": "Sentry", "category": "cloud", "featured": true, "priority": 30 },
+  { "name": "Vitest", "category": "frontend", "featured": true, "priority": 31 },
   {
     "name": "GCP",
     "logo": "googlecloud",
     "category": "cloud",
-    "cvLabel": "GCP (Vertex AI)",
-    "featured": true
+    "cvLabel": "GCP (Vertex AI)"
   },
-  { "name": "Terraform", "category": "cloud", "featured": true },
-  { "name": "Docker", "category": "cloud", "featured": true },
-  { "name": "Kubernetes", "category": "cloud", "featured": true },
-  { "name": "GitHub Actions", "logo": "githubactions", "category": "cloud", "featured": true },
-  { "name": "Sentry", "category": "cloud", "featured": true },
+  { "name": "MCP", "logo": "modelcontextprotocol", "category": "ai" },
+  { "name": "LLMOps", "category": "ai" },
+  { "name": "Fine-Tuning", "category": "ai", "cvLabel": "Fine-Tuning (LoRA/PEFT)" },
+  { "name": "Prompt Engineering", "category": "ai" },
+  { "name": "Microsserviços", "category": "backend" },
+  { "name": "Express", "category": "backend" },
+  { "name": "Firebase", "category": "backend", "cvLabel": "Firebase / Firestore" },
+  { "name": "Elasticsearch", "logo": "elasticsearch", "category": "backend" },
+  { "name": "Trigger.dev", "logo": "triggerdotdev", "category": "backend" },
+  { "name": "Tailwind CSS", "logo": "tailwindcss", "category": "frontend" },
+  { "name": "TanStack Query", "logo": "reactquery", "category": "frontend" },
+  { "name": "WebSockets", "category": "frontend" },
+  { "name": "Web Audio API", "category": "frontend" },
+  { "name": "Playwright", "category": "frontend" },
+  { "name": "Kubernetes", "category": "cloud" },
   { "name": "Arquitetura Cloud-Native", "category": "cloud" }
 ]

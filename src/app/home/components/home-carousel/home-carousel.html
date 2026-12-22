@@ -14,11 +14,10 @@
     <button
       type="button"
       class="embla__slide"
-      aria-roledescription="slide"
-      [attr.aria-label]="project.title"
+      [attr.aria-label]="detailsAriaLabel(project)"
       (click)="selected.set(project)"
     >
-      <img [ngSrc]="project.image" [alt]="project.title" fill [priority]="$first" />
+      <img [ngSrc]="project.image" alt="" fill [priority]="$first" />
     </button>
     }
   </div>
@@ -38,13 +37,25 @@
   <p class="detail__tech">{{ project.technologies.join(' · ') }}</p>
   <div class="detail__links">
     @if (project.site) {
-    <a app-button [href]="project.site" target="_blank" rel="noopener noreferrer">
-      <ng-icon name="faSolidArrowUpRightFromSquare" />
+    <a
+      app-button
+      [href]="project.site"
+      target="_blank"
+      rel="noopener noreferrer"
+      [attr.aria-label]="siteAriaLabel(project)"
+    >
+      <ng-icon name="faSolidArrowUpRightFromSquare" aria-hidden="true" />
       <span i18n="@@projectSite">Ver site</span>
     </a>
     } @if (project.github) {
-    <a app-button [href]="project.github" target="_blank" rel="noopener noreferrer">
-      <ng-icon name="faBrandGithub" />
+    <a
+      app-button
+      [href]="project.github"
+      target="_blank"
+      rel="noopener noreferrer"
+      [attr.aria-label]="githubAriaLabel(project)"
+    >
+      <ng-icon name="faBrandGithub" aria-hidden="true" />
       <span>GitHub</span>
     </a>
     }

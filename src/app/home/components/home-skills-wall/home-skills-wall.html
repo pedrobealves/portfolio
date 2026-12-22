@@ -1,6 +1,6 @@
 <div class="skills">
   <div class="skills__header">
-    <h2 i18n="@@skillsTitle">Habilidades</h2>
+    <h2 i18n="@@skillsTitle">Competências</h2>
     <div class="skills__line"></div>
   </div>
   <ul class="skills__wrapper" role="list">
@@ -8,12 +8,12 @@
     <li class="skills__tag">
       <img
         [src]="iconUrl(skill)"
-        alt="Ícone da habilidade {{ skill.name }}"
-        i18n-alt="@@skillIconAlt"
+        alt=""
+        aria-hidden="true"
         (error)="hideIcon($event)"
       />
       {{ skill.name }}
-      <div></div>
+      <div aria-hidden="true"></div>
     </li>
     }
   </ul>

@@ -52,7 +52,7 @@ export const LOCALE_COPY = {
       ai: 'IA e LLMs',
       backend: 'Arquitetura e Backend',
       frontend: 'Frontend',
-      cloud: 'Cloud e DevOps',
+      cloud: 'Nuvem e DevOps',
       languages: 'Idiomas'
     },
     defaultFilename: 'Pedro_Bernardi_CV_PT-BR.pdf'

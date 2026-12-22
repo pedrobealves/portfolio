@@ -3,7 +3,7 @@
   <file source-language="pt-BR" datatype="plaintext" original="ng2.template">
     <body>
       <trans-unit id="avatarAlt" datatype="html">
-        <source>Foto de Pedro Bernardi</source>
+        <source>Ilustração de Pedro Bernardi</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/home/components/home-avatar/home-avatar.html</context>
           <context context-type="linenumber">4,5</context>
@@ -23,18 +23,32 @@
           <context context-type="linenumber">6,7</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="downloadCvCta" datatype="html">
-        <source>Baixar CV</source>
+      <trans-unit id="projectSite" datatype="html">
+        <source>Ver site</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/home/components/home-carousel/home-carousel.html</context>
+          <context context-type="linenumber">48,50</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="downloadCvLabel" datatype="html">
+        <source>Baixar currículo (PDF)</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/home/components/home-contact/home-contact.html</context>
           <context context-type="linenumber">9,10</context>
         </context-group>
       </trans-unit>
+      <trans-unit id="downloadCvCta" datatype="html">
+        <source>Baixar CV</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/home/components/home-contact/home-contact.html</context>
+          <context context-type="linenumber">15,17</context>
+        </context-group>
+      </trans-unit>
       <trans-unit id="educationTitle" datatype="html">
-        <source>Educação</source>
+        <source>Formação</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/home/components/home-education/home-education.html</context>
-          <context context-type="linenumber">10,11</context>
+          <context context-type="linenumber">2</context>
         </context-group>
       </trans-unit>
       <trans-unit id="experienceTitle" datatype="html">
@@ -45,14 +59,14 @@
         </context-group>
       </trans-unit>
       <trans-unit id="switchLanguage" datatype="html">
-        <source>Trocar idioma</source>
+        <source>Ver em inglês</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/home/components/home-header/home-header.html</context>
-          <context context-type="linenumber">9</context>
+          <context context-type="sourcefile">src/app/home/components/home-language/home-language.html</context>
+          <context context-type="linenumber">8,9</context>
         </context-group>
       </trans-unit>
       <trans-unit id="projectsTitle" datatype="html">
-        <source>projetos</source>
+        <source>Projetos</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/home/components/home-projects/home-projects.html</context>
           <context context-type="linenumber">3</context>
@@ -73,38 +87,38 @@
         </context-group>
       </trans-unit>
       <trans-unit id="skillsTitle" datatype="html">
-        <source>Habilidades</source>
+        <source>Competências</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/home/components/home-skills-wall/home-skills-wall.html</context>
           <context context-type="linenumber">3,4</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="skillIconAlt" datatype="html">
-        <source>Ícone da habilidade <x id="INTERPOLATION" equiv-text="{{ skill.name }}"/></source>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/home/components/home-skills-wall/home-skills-wall.html</context>
-          <context context-type="linenumber">11,12</context>
-        </context-group>
-      </trans-unit>
       <trans-unit id="socialNav" datatype="html">
-        <source>Redes sociais</source>
+        <source>Contato e perfis</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/home/components/home-social/home-social.html</context>
           <context context-type="linenumber">2</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="footerGithubLabel" datatype="html">
+        <source>Código do site no GitHub (abre em nova aba)</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/home/home.html</context>
+          <context context-type="linenumber">15,16</context>
         </context-group>
       </trans-unit>
       <trans-unit id="loadError" datatype="html">
         <source> Não foi possível carregar todo o conteúdo. <x id="START_TAG_BUTTON" ctype="x-button" equiv-text="&lt;button type=&quot;button&quot; app-button (click)=&quot;retry()&quot;&gt;"/>Tentar novamente<x id="CLOSE_TAG_BUTTON" ctype="x-button" equiv-text="&lt;/button&gt;"/></source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/home/home.html</context>
-          <context context-type="linenumber">22,26</context>
+          <context context-type="linenumber">24,28</context>
         </context-group>
       </trans-unit>
       <trans-unit id="dialogClose" datatype="html">
         <source>Fechar</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/shared/detail-dialog/detail-dialog.html</context>
-          <context context-type="linenumber">10</context>
+          <context context-type="linenumber">17</context>
         </context-group>
       </trans-unit>
     </body>

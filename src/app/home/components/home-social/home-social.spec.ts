@@ -52,7 +52,9 @@ describe('HomeSocial', () => {
 
     const whatsapp = links.find((link) => link.href.startsWith('https://wa.me/5543991827934'))
     expect(whatsapp).toBeDefined()
-    expect(whatsapp?.getAttribute('aria-label')).toBe('Conversar com Pedro no WhatsApp')
+    expect(whatsapp?.getAttribute('aria-label')).toBe(
+      'Conversar com Pedro no WhatsApp (abre em nova aba)'
+    )
     expect(whatsapp?.getAttribute('target')).toBe('_blank')
     expect(whatsapp?.getAttribute('rel')).toBe('noopener noreferrer')
     expect(links.some((link) => link.href.includes('twitter.com') || link.href.includes('x.com'))).toBe(

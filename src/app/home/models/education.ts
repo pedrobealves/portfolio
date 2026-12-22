@@ -1,5 +1,6 @@
 export type Education = {
   name: string
+  shortLabel?: string
   institution: string
   institutionFull?: string
   degree: string
