@@ -66,4 +66,35 @@ describe('HomeExperience', () => {
     expect(dialog.textContent).not.toContain('**')
     expect(dialog.querySelector('strong')?.textContent).toBe('90+ tipos')
   })
+
+  it('replaces regular hyphens with non-breaking hyphens in role card subtitles', async () => {
+    TestBed.configureTestingModule({
+      imports: [HomeExperience],
+      providers: [
+        provideHttpClient(withFetch()),
+        provideHttpClientTesting(),
+        provideAngularSvgIcon(),
+        { provide: LOCALE_ID, useValue: 'pt-BR' }
+      ]
+    })
+    const http = TestBed.inject(HttpTestingController)
+    const fixture = TestBed.createComponent(HomeExperience)
+    TestBed.tick()
+    http.expectOne('assets/i18n/pt-BR/experience.json').flush([
+      {
+        role: 'Engenheiro de Software Full-Stack',
+        company: 'Freelancer',
+        period: 'Nov 2019 – Nov 2023',
+        icon: 'faSolidBriefcase',
+        achievements: ['BlogMIL.'],
+        technologies: ['TypeScript']
+      }
+    ])
+    http.match(() => true).forEach((r) => r.flush([]))
+    await TestBed.inject(ApplicationRef).whenStable()
+    fixture.detectChanges()
+
+    const sub = (fixture.nativeElement as HTMLElement).querySelector('.role__sub')
+    expect(sub?.textContent).toBe('Engenheiro de Software Full\u2011Stack')
+  })
 })
