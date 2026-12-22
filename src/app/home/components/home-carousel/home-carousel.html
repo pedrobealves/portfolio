@@ -18,6 +18,10 @@
       (click)="selected.set(project)"
     >
       <img [ngSrc]="project.image" alt="" fill [priority]="$first" />
+      <span class="embla__caption" aria-hidden="true">
+        <span class="embla__title">{{ project.title }}</span>
+        <span class="embla__year">{{ project.year }}</span>
+      </span>
     </button>
     }
   </div>

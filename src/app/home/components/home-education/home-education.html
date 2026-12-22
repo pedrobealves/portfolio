@@ -10,7 +10,10 @@
         [attr.aria-label]="education.name"
         (click)="selected.set(education)"
       >
-        <img [src]="education.logo" alt="" aria-hidden="true" class="course__logo" />
+        <span class="course__badge">
+          <img [src]="education.logo" alt="" aria-hidden="true" class="course__logo" />
+        </span>
+        <span class="course__label" aria-hidden="true">{{ education.shortLabel ?? education.name }}</span>
       </button>
     </app-card-button>
     }
