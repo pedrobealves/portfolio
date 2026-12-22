@@ -13,7 +13,7 @@
     &__logo {
       width: 2em;
       flex: none;
-      filter: brightness(0.42) saturate(1.25);
+      color: $black-green;
     }
     &__identity {
       min-width: 0;
@@ -22,22 +22,21 @@
       gap: 0.18em;
     }
     &__title {
-      font-size: 1.05em;
-      font-weight: 900;
-      color: $ink-green;
+      font-size: 1.1em;
+      font-weight: bolder;
+      color: $black-green;
     }
     &__subtitle {
       font-size: 0.76em;
       font-weight: 700;
       letter-spacing: 0.04em;
-      color: $ink-green;
+      color: $black-green;
     }
     &__dots {
-      width: 3.4em;
+      width: 4em;
       flex: none;
       object-fit: contain;
       margin-left: auto;
-      filter: brightness(0.6);
     }
   }
 }
