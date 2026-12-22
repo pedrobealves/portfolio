@@ -4,6 +4,7 @@
     "shortLabel": "Applied GenAI",
     "cvTitle": "Postgraduate Specialization in Applied Generative AI",
     "degree": "Specialization (Lato Sensu)",
+    "status": "In progress",
     "institution": "UTFPR",
     "institutionFull": "Universidade Tecnológica Federal do Paraná (UTFPR)",
     "location": "Curitiba, Brazil",
@@ -12,7 +13,16 @@
     "cvPeriod": "Apr 2026 – Expected Jan 2028",
     "includeInCv": true,
     "logo": "assets/images/pos-utfpr.svg",
-    "description": "In progress. Coursework covers autonomous agents with LangGraph, information retrieval (RAG), fine-tuning (LoRA/PEFT), language model evaluation and operations (LLMOps), and AI governance (NIST AI RMF, EU AI Act)."
+    "description": "In progress. Coursework covers autonomous agents with LangGraph, information retrieval (RAG), fine-tuning (LoRA/PEFT), language model evaluation and operations (LLMOps), and AI governance (NIST AI RMF, EU AI Act).",
+    "topics": [
+      "LangGraph Agents",
+      "RAG",
+      "Fine-Tuning (LoRA/PEFT)",
+      "LLMOps",
+      "RAGAs & TruLens",
+      "NIST AI RMF",
+      "EU AI Act"
+    ]
   },
   {
     "name": "B.Sc. in Computer Engineering",
@@ -28,6 +38,14 @@
     "gpa": "CR: 0.85",
     "includeInCv": true,
     "logo": "assets/images/utfpr.svg",
-    "description": "Software, hardware, and integrated systems: algorithms, data structures, software architecture, distributed systems, artificial intelligence, networks, security, and embedded systems. Final thesis: Circulogi, a directed-graph digital circuit simulator."
+    "description": "Software, hardware, and integrated systems: algorithms, data structures, software architecture, distributed systems, artificial intelligence, networks, security, and embedded systems. Final thesis: Circulogi, a directed-graph digital circuit simulator.",
+    "topics": [
+      "Algorithms",
+      "Software Architecture",
+      "Distributed Systems",
+      "Artificial Intelligence",
+      "Networks & Security",
+      "Embedded Systems"
+    ]
   }
 ]

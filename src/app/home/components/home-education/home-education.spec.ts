@@ -9,11 +9,15 @@ const EDUCATION = [
   {
     name: 'Pós-graduação em IA Generativa Aplicada',
     degree: 'Especialização (Lato Sensu)',
+    status: 'Em andamento',
     institution: 'UTFPR',
+    institutionFull: 'Universidade Tecnológica Federal do Paraná (UTFPR)',
+    location: 'Curitiba, Brasil',
     start: 'Abr 2026',
     end: 'Previsto Jan 2028',
     logo: 'assets/images/pos-utfpr.svg',
-    description: 'Ciclo completo de IA generativa.'
+    description: 'Ciclo completo de IA generativa.',
+    topics: ['LangGraph', 'RAG']
   },
   {
     name: 'Bacharelado em Engenharia de Computação',
@@ -64,6 +68,10 @@ describe('HomeEducation', () => {
     expect(dialog.textContent).toContain('IA Generativa')
     expect(dialog.textContent).toContain('Abr 2026 – Previsto Jan 2028')
     expect(dialog.textContent).not.toContain('CR:')
+    expect(dialog.querySelector('.detail__card-metric')?.textContent?.trim()).toBe('Em andamento')
+    expect(
+      Array.from(dialog.querySelectorAll('.detail__card-tag')).map((el) => el.textContent?.trim())
+    ).toEqual(['LangGraph', 'RAG'])
   })
 
   it('displays GPA/CR in the period line when provided', async () => {

@@ -60,8 +60,15 @@ describe('HomeCarousel', () => {
 
     const dialog = root.querySelector<HTMLDialogElement>('dialog')
     const links = Array.from(dialog?.querySelectorAll<HTMLAnchorElement>('.detail__links a') ?? [])
+    const tags = Array.from(dialog?.querySelectorAll('.detail__card-tag') ?? []).map((el) =>
+      el.textContent?.trim()
+    )
 
     expect(dialog?.open).toBe(true)
+    expect(dialog?.querySelector('.detail__preview img')?.getAttribute('src')).toBe(
+      'assets/images/projects/circulogi.jpeg'
+    )
+    expect(tags).toEqual(['Nuxt', 'Vue 3'])
     expect(links.map((link) => link.getAttribute('aria-label'))).toEqual([
       'Visit Circulogi website (opens in a new tab)',
       'View Circulogi code on GitHub (opens in a new tab)'

@@ -34,11 +34,26 @@
   (closed)="selected.set(null)"
 >
   @if (selected(); as project) {
-  <p class="detail__period">{{ project.year }}</p>
-  <ul class="detail__list">
-    <li>{{ project.description }}</li>
-  </ul>
-  <p class="detail__tech">{{ project.technologies.join(' · ') }}</p>
+  <div class="detail__meta">
+    <span class="detail__period">{{ project.year }}</span>
+    @if (project.badge) {
+    <span class="detail__card-metric">{{ project.badge }}</span>
+    }
+  </div>
+  <div class="detail__preview">
+    <img [src]="project.image" alt="" />
+  </div>
+  <div class="detail__card">
+    <p class="detail__card-body">{{ project.description }}</p>
+    @if (project.technologies.length) {
+    <ul class="detail__card-tags" role="list">
+      @for (tech of project.technologies; track tech) {
+      <li class="detail__card-tag">{{ tech }}</li>
+      }
+    </ul>
+    }
+  </div>
+  @if (project.site || project.github) {
   <div class="detail__links">
     @if (project.site) {
     <a
@@ -64,5 +79,6 @@
     </a>
     }
   </div>
+  }
   }
 </app-detail-dialog>

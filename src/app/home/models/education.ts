@@ -8,6 +8,8 @@ export type Education = {
   end?: string
   location?: string
   gpa?: string
+  status?: string
+  topics?: string[]
   cvTitle?: string
   cvPeriod?: string
   includeInCv?: boolean

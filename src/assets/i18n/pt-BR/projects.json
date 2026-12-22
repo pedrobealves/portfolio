@@ -2,6 +2,7 @@
   {
     "title": "Circulogi",
     "year": "2025",
+    "badge": "TCC · Indicado CREA",
     "site": "https://circulogi.pedrobernardi.com/",
     "github": "https://github.com/pedrobealves/circulogi",
     "image": "assets/images/projects/circulogi.jpeg",
@@ -28,6 +29,7 @@
   {
     "title": "BlogMIL",
     "year": "2017",
+    "badge": "200 mil+ usuários/mês",
     "github": "https://github.com/pedrobealves/blog-mil-gatsby-blogger",
     "image": "assets/images/projects/screen-5.webp",
     "description": "Portal de notícias (200 mil+ usuários mensais) desenvolvido com React, Gatsby e GraphQL, com plugin personalizado para importar posts e páginas da API do Blogger.",
@@ -36,6 +38,7 @@
   {
     "title": "ng+",
     "year": "2023",
+    "badge": "50 mil+ acessos/mês",
     "site": "https://ng-mais-nextjs-sanity.vercel.app/",
     "image": "assets/images/projects/screen-1.webp",
     "github": "https://github.com/pedrobealves/ng-mais-nextjs-sanity",
