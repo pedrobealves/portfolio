@@ -118,4 +118,44 @@ describe('HomeExperience', () => {
       Array.from(dialog.querySelectorAll('.detail__card-tag')).map((el) => el.textContent?.trim())
     ).toEqual(['PyTorch', 'CUDA'])
   })
+
+  it('renders a custom SVG logo inside the button and dialog header when logo is set', async () => {
+    TestBed.configureTestingModule({
+      imports: [HomeExperience],
+      providers: [
+        provideHttpClient(withFetch()),
+        provideHttpClientTesting(),
+        provideAngularSvgIcon(),
+        { provide: LOCALE_ID, useValue: 'pt-BR' }
+      ]
+    })
+    const http = TestBed.inject(HttpTestingController)
+    const fixture = TestBed.createComponent(HomeExperience)
+    TestBed.tick()
+    http.expectOne('assets/i18n/pt-BR/experience.json').flush([
+      {
+        role: 'Engenheiro de IA',
+        company: 'Meerkat Coding',
+        period: 'Mai 2024 – Atual',
+        icon: 'faSolidRobot',
+        logo: 'assets/images/meerkat.svg',
+        achievements: ['Entrega.'],
+        technologies: ['Python']
+      }
+    ])
+    http.match(() => true).forEach((r) => r.flush([]))
+    await TestBed.inject(ApplicationRef).whenStable()
+    fixture.detectChanges()
+
+    const root = fixture.nativeElement as HTMLElement
+    const btnLogo = root.querySelector<HTMLImageElement>('.role__logo')
+    expect(btnLogo?.getAttribute('src')).toBe('assets/images/meerkat.svg')
+    expect(btnLogo?.getAttribute('alt')).toBe('')
+
+    root.querySelector<HTMLButtonElement>('.role')?.click()
+    fixture.detectChanges()
+
+    const dialogLogo = root.querySelector<HTMLImageElement>('dialog .dialog__logo')
+    expect(dialogLogo?.getAttribute('src')).toBe('assets/images/meerkat.svg')
+  })
 })

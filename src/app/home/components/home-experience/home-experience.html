@@ -10,7 +10,11 @@
         [attr.aria-label]="experience.role + ' — ' + experience.company"
         (click)="selected.set(experience)"
       >
+        @if (experience.logo) {
+        <img [src]="experience.logo" alt="" aria-hidden="true" class="role__logo" />
+        } @else {
         <ng-icon class="icon--yellow" [name]="experience.icon" aria-hidden="true" />
+        }
       </button>
     </app-card-button>
     }
@@ -19,6 +23,7 @@
 
 <app-detail-dialog
   [open]="selected() !== null"
+  [logo]="selected()?.logo ?? ''"
   [icon]="selected()?.icon ?? ''"
   [title]="(selected()?.role ?? '') + ' — ' + (selected()?.company ?? '')"
   (closed)="selected.set(null)"

@@ -5,6 +5,7 @@
     "location": "Brazil (Remote, International Clients)",
     "period": "May 2024 – Present",
     "icon": "faSolidRobot",
+    "logo": "assets/images/meerkat.svg",
     "includeInCv": true,
     "achievements": [
       "Built a few-shot GPU computer-vision counting **POC** (CountGD++, PyTorch/CUDA on AWS EC2 GPU, FastAPI, React 19, PostgreSQL 17, Terraform IaC) for industrial scaffolding (~900 SKUs), delivering **50 configured products** and **79 test deploys** in 1 month with in-memory RT-DETR facial blur (privacy/LGPD) and reducing internal benchmark error on one component type (crossbars/ledgers) from **5.8 → 1.6 pieces** (evaluating CountGD++, SAM 3, and GeCo2).",

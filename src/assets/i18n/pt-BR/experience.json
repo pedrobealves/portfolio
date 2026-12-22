@@ -5,6 +5,7 @@
     "location": "Brasil (Remoto, Clientes Internacionais)",
     "period": "Mai 2024 – Atual",
     "icon": "faSolidRobot",
+    "logo": "assets/images/meerkat.svg",
     "includeInCv": true,
     "achievements": [
       "Desenvolveu **POC** de contagem por visão computacional few-shot em GPU (CountGD++, PyTorch/CUDA em AWS EC2 GPU, FastAPI, React 19, PostgreSQL 17, Terraform IaC) para locação de andaimes industriais (~900 SKUs), com **50 produtos configurados** e **79 deploys de teste** em 1 mês, blur facial em memória via RT-DETR (privacidade/LGPD) e redução do erro em benchmark interno nas travessas (um tipo de componente) de **5,8 → 1,6 peças** (comparando CountGD++, SAM 3 e GeCo2).",
