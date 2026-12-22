@@ -11,47 +11,18 @@
   }
 
   .role {
-    display: flex;
-    flex-direction: column;
-    justify-content: flex-start;
+    justify-content: center;
     align-items: center;
-    gap: 0.45em;
-    width: 100%;
-    height: 100%;
-    padding-top: 0.2em;
-    text-align: center;
+    display: flex;
+    border-radius: $radius-pill;
+    width: 6.5em;
+    height: 6.5em;
+    border: 0.3em solid $soft-purple;
+    //background-color: $soft-purple-purple;
     cursor: pointer;
+    transition: border-color 0.2s;
 
-    &__badge {
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      border-radius: $radius-pill;
-      width: 4.8em;
-      height: 4.8em;
-      flex: none;
-      border: 0.28em solid $soft-purple;
-      transition: border-color 0.2s;
-    }
-
-    &__label {
-      color: $smoke;
-      font-size: 0.88em;
-      font-weight: 800;
-      letter-spacing: 0.04em;
-      line-height: 1.2;
-    }
-
-    &__sub {
-      color: $pale-purple;
-      font-size: 0.78em;
-      font-weight: 700;
-      letter-spacing: 0.03em;
-      line-height: 1.25;
-      text-wrap: balance;
-    }
-
-    &:hover &__badge {
+    &:hover {
       border-color: $yellow;
     }
   }

@@ -25,12 +25,6 @@ function parseBoldSegments(text: string): AchievementSegment[] {
     })
 }
 
-const NON_BREAKING_HYPHEN = '\u2011'
-
-function preventHyphenBreak(text: string): string {
-  return text.replaceAll('-', NON_BREAKING_HYPHEN)
-}
-
 @Component({
   selector: 'app-home-experience',
   standalone: true,
@@ -48,5 +42,4 @@ export class HomeExperience {
   )
   protected selected = signal<Experience | null>(null)
   protected readonly formatAchievement = parseBoldSegments
-  protected readonly formatRoleSubtitle = preventHyphenBreak
 }

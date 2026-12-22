@@ -10,11 +10,7 @@
         [attr.aria-label]="experience.role + ' — ' + experience.company"
         (click)="selected.set(experience)"
       >
-        <span class="role__badge">
-          <ng-icon class="icon--yellow" [name]="experience.icon" aria-hidden="true" />
-        </span>
-        <span class="role__label" aria-hidden="true">{{ experience.company }}</span>
-        <span class="role__sub" aria-hidden="true">{{ formatRoleSubtitle(experience.role) }}</span>
+        <ng-icon class="icon--yellow" [name]="experience.icon" aria-hidden="true" />
       </button>
     </app-card-button>
     }
