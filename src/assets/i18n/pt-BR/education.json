@@ -1,24 +1,36 @@
 [
   {
-    "name": "Pós-graduação em IA Generativa Aplicada",
+    "name": "Especialização em IA Generativa Aplicada",
+    "shortLabel": "IA Generativa",
     "cvTitle": "Especialização em IA Generativa Aplicada",
     "degree": "Especialização (Lato Sensu)",
+    "status": "Em andamento",
     "institution": "UTFPR",
-    "institutionFull": "Universidade Tecnológica Federal do Paraná – UTFPR",
+    "institutionFull": "Universidade Tecnológica Federal do Paraná (UTFPR)",
     "location": "Curitiba, Brasil",
     "start": "Abr 2026",
     "end": "Previsto Jan 2028",
     "cvPeriod": "Abr 2026 – Previsto Jan 2028",
     "includeInCv": true,
     "logo": "assets/images/pos-utfpr.svg",
-    "description": "Ciclo completo de IA generativa: LLMOps, RAG e fine-tuning (LoRA/PEFT), agentes autônomos com LangGraph, avaliação com RAGAs e TruLens, e governança (NIST AI RMF, EU AI Act). Em andamento."
+    "description": "Curso em andamento. A grade inclui agentes autônomos com LangGraph, recuperação de informação (RAG), fine-tuning (LoRA/PEFT), avaliação e operação de modelos de linguagem (LLMOps) e governança de IA (NIST AI RMF, EU AI Act).",
+    "topics": [
+      "Agentes com LangGraph",
+      "RAG",
+      "Fine-Tuning (LoRA/PEFT)",
+      "LLMOps",
+      "RAGAs & TruLens",
+      "NIST AI RMF",
+      "EU AI Act"
+    ]
   },
   {
     "name": "Bacharelado em Engenharia de Computação",
+    "shortLabel": "Eng. Computação",
     "cvTitle": "Bacharelado em Engenharia de Computação",
     "degree": "Graduação",
     "institution": "UTFPR",
-    "institutionFull": "Universidade Tecnológica Federal do Paraná – UTFPR",
+    "institutionFull": "Universidade Tecnológica Federal do Paraná (UTFPR)",
     "location": "Cornélio Procópio, Brasil",
     "start": "Mar 2017",
     "end": "Jul 2025",
@@ -26,6 +38,14 @@
     "gpa": "CR: 0,85",
     "includeInCv": true,
     "logo": "assets/images/utfpr.svg",
-    "description": "Formação em software, hardware e sistemas integrados: algoritmos, estruturas de dados, arquitetura de software, sistemas distribuídos, redes, segurança, eletrônica e sistemas embarcados."
+    "description": "Formação em software, hardware e sistemas integrados: algoritmos, estruturas de dados, arquitetura de software, sistemas distribuídos, inteligência artificial, redes, segurança e sistemas embarcados. No TCC, desenvolveu o Circulogi para simular circuitos digitais com grafos direcionados.",
+    "topics": [
+      "Algoritmos",
+      "Arquitetura de Software",
+      "Sistemas Distribuídos",
+      "Inteligência Artificial",
+      "Redes & Segurança",
+      "Sistemas Embarcados"
+    ]
   }
 ]

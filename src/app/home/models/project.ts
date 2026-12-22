@@ -1,6 +1,7 @@
 export type Project = {
   title: string
   year: string
+  badge?: string
   description: string
   image: string
   technologies: string[]

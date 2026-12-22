@@ -1,9 +1,9 @@
 {
   "name": "Pedro Bernardi",
   "user": "pedrobealves",
-  "description": "Software & AI Engineer · GenAI, Multi-Agent Systems & Software Architecture",
+  "description": "AI Engineer · Software Architecture",
   "email": "hello@pedrobernardi.com",
-  "portfolioUrl": "https://pedrobernardi.com",
+  "portfolioUrl": "https://pedrobernardi.com/en/",
   "location": "Paraná, Brazil (Remote)",
   "repository": "https://github.com/pedrobealves/portfolio",
   "languages": [
@@ -15,7 +15,7 @@
     {
       "name": "whatsapp",
       "icon": "faBrandWhatsapp",
-      "href": "https://wa.me/5543991827934?text=Hi%20Pedro%2C%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20connect.",
+      "href": "https://wa.me/5543991827934?text=Hi%20Pedro%2C%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20talk%20about%20a%20project%20or%20a%20role.",
       "label": "Chat with Pedro on WhatsApp"
     },
     {

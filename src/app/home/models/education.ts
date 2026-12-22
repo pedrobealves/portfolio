@@ -1,5 +1,6 @@
 export type Education = {
   name: string
+  shortLabel?: string
   institution: string
   institutionFull?: string
   degree: string
@@ -7,6 +8,8 @@ export type Education = {
   end?: string
   location?: string
   gpa?: string
+  status?: string
+  topics?: string[]
   cvTitle?: string
   cvPeriod?: string
   includeInCv?: boolean

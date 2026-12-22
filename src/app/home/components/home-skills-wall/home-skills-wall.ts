@@ -12,10 +12,18 @@ const CATEGORY_PRIORITY: Record<SkillCategory, number> = {
   frontend: 3
 }
 
+const DEFAULT_SKILL_PRIORITY = 999
+const DEFAULT_CATEGORY_PRIORITY = 99
+
 function prioritizeSkills(skills: Skill[]): Skill[] {
   return [...skills].sort((left, right) => {
-    const leftCategory = left.category ? CATEGORY_PRIORITY[left.category] : 99
-    const rightCategory = right.category ? CATEGORY_PRIORITY[right.category] : 99
+    const leftPriority = left.priority ?? DEFAULT_SKILL_PRIORITY
+    const rightPriority = right.priority ?? DEFAULT_SKILL_PRIORITY
+    if (leftPriority !== rightPriority) {
+      return leftPriority - rightPriority
+    }
+    const leftCategory = left.category ? CATEGORY_PRIORITY[left.category] : DEFAULT_CATEGORY_PRIORITY
+    const rightCategory = right.category ? CATEGORY_PRIORITY[right.category] : DEFAULT_CATEGORY_PRIORITY
     return leftCategory - rightCategory
   })
 }

@@ -6,7 +6,7 @@
     "start": "ng serve",
     "start:en": "ng serve --configuration=development-en",
     "preview": "npm run build && node scripts/preview.mjs",
-    "build": "ng build",
+    "build": "ng build && node scripts/localize-index.mjs",
     "watch": "ng build --watch --configuration development",
     "test": "ng test",
     "test:cv": "vitest run scripts/cv",

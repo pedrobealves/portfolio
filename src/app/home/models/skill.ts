@@ -7,4 +7,5 @@ export type Skill = {
   cvLabel?: string
   featured?: boolean
   includeInCv?: boolean
+  priority?: number
 }

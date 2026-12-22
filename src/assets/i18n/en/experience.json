@@ -1,18 +1,57 @@
 [
   {
-    "role": "Software & AI Engineer",
+    "role": "AI Engineer",
     "company": "Meerkat Coding",
     "location": "Brazil (Remote, International Clients)",
     "period": "May 2024 – Present",
     "icon": "faSolidRobot",
+    "logo": "assets/images/meerkat.svg",
     "includeInCv": true,
     "achievements": [
-      "Architected a **5–7 stage** multimodal document-processing pipeline (n8n, Gemini 3.1/2.5 Pro, OAuth2 REST, AWS Elasticsearch) for a UK mortgage fintech, automating intake, classification, extraction, and validation across **90+ document types** at **~40K documents/week** with automated retry/fallback and **632-creditor** fuzzy matching.",
-      "Led engineering and production operations for a Brazilian scholarship nonprofit's selection platform (**25K+ applications**, **29K accounts**, **1.03 TB** resumable video uploads) on React, TypeScript, and Supabase/PostgreSQL (**171 tables**, **257 RLS policies**, **65 Edge Functions**, **20 integrations**), enforcing hash-locked/rollback-safe writes, **148 post-deploy invariants**, and k-anonymity-style privacy exports.",
-      "Directed delivery of a few-shot computer-vision counting POC (CountGD++, PyTorch/CUDA on AWS EC2 GPU, FastAPI, React 19, PostgreSQL 17, Terraform IaC) for industrial scaffolding (~900 SKUs), shipping **50 configured products** and **79 test deploys** in 1 month with in-memory RT-DETR facial blur (LGPD) and reducing internal benchmark error on primary frames from **5.8 → 1.6** pieces MAE (evaluating CountGD++ vs. SAM 3 and GeCo2).",
-      "Built an **81-node** multi-agent real-estate zoning and comps pipeline (n8n, Python, GPT-5.2, Supabase pgvector) combining ArcGIS spatial queries (**6 counties**), AI-navigated municipal ordinances (**71 jurisdictions**), and a **10.6K-chunk** hybrid vector RAG fallback to evaluate **1,040+ commercial properties** across **266 fields**.",
-      "Architected **FAQAI**, a multi-tenant omnichannel AI support platform (Next.js 16, TypeScript, Python, Trigger.dev v4, Pinecone RAG) with **41 API routes**, **9 async media/RAG pipelines**, tiered **OpenAI GPT-5 / Vertex AI Gemini** routing, self-hosted WhatsApp (Docker/PostgreSQL/Redis), Sentry monitoring, and a published Rollup React widget.",
+      "Built a few-shot GPU computer-vision counting **POC** (CountGD++, PyTorch/CUDA on AWS EC2 GPU, FastAPI, React 19, PostgreSQL 17, Terraform IaC) for industrial scaffolding (~900 SKUs), delivering **50 configured products** and **79 test deploys** in 1 month with in-memory RT-DETR facial blur (privacy/LGPD) and reducing internal benchmark error on one component type (crossbars/ledgers) from **5.8 → 1.6 pieces** (evaluating CountGD++, SAM 3, and GeCo2).",
+      "Architected a **5–7 stage** multimodal document-processing pipeline (Gemini 3.1/2.5 Pro, OAuth2 REST, Elasticsearch) for a UK mortgage fintech, automating intake, OCR, classification, extraction, **derived fields**, and validation across **90+ document types** at **~40K documents/week** with automated retry/fallback and **632-creditor** fuzzy matching.",
+      "Led engineering and production operations for a nonprofit scholarship platform (**25K+ applications**, **29K accounts**, **1.03 TB** resumable video uploads) on React, TypeScript, and Supabase/PostgreSQL (**171 tables**, **257 RLS policies**, **65 Edge Functions**, hash-locked/rollback-safe writes, **148 post-deploy invariants**); designed a **Generative UI** & AI dashboard architecture using typed tool calling over aggregates (spec-driven panel charts, no raw SQL or PII exposed to the model).",
+      "Built a multi-agent US real-estate zoning and comps system (Python, GPT-5.2, Supabase pgvector) combining ArcGIS spatial queries (**6 counties**), AI-assisted lookup across municipal ordinances (**71 jurisdictions**), and a **10.6K-chunk** vector RAG fallback to evaluate **1,040+ commercial properties** across **266 fields**.",
+      "Architected **FAQAI**, a multi-tenant omnichannel AI support platform (Next.js 16, TypeScript, Python, Trigger.dev v4, retrieval-augmented generation — RAG — with Pinecone) with **41 API routes**, **9 async media/RAG pipelines**, tiered **OpenAI GPT-5 / Vertex AI Gemini** routing, self-hosted WhatsApp (Docker/PostgreSQL/Redis), Sentry monitoring, and a published Rollup React widget.",
       "Engineered **Navi**, a real-time AI voice meeting moderator (Next.js 15, TypeScript, OpenAI Realtime WebSockets, Web Audio AudioWorklet) streaming dual **24 kHz PCM16** channels with wake-word handoff, **5 live function-calling tools**, GPT-4.1-nano turn routing, and Firebase/Firestore BFF auth on AWS Amplify."
+    ],
+    "highlights": [
+      {
+        "title": "GPU Computer-Vision POC",
+        "metric": "5.8 → 1.6 pieces",
+        "summary": "Few-shot counting proof of concept for industrial scaffolding (~900 SKUs), delivering **50 configured products**, **79 test deploys** in 1 month, and in-memory RT-DETR facial blur (privacy/LGPD). Reduced internal benchmark counting error on one component type from **5.8 to 1.6 pieces** across CountGD++, SAM 3, and GeCo2.",
+        "stack": ["CountGD++", "PyTorch", "CUDA", "AWS EC2 GPU", "FastAPI", "React 19", "PostgreSQL 17", "Terraform"]
+      },
+      {
+        "title": "Multimodal Document Pipeline",
+        "metric": "~40K docs/wk",
+        "summary": "A **5–7 stage** workflow for a UK mortgage fintech automating intake, OCR, classification, extraction, **derived fields**, and validation across **90+ document types**, with automated retry/fallback and **632-creditor** fuzzy matching.",
+        "stack": ["Gemini 3.1/2.5 Pro", "OAuth2 REST", "Elasticsearch"]
+      },
+      {
+        "title": "Production Scholarship Platform",
+        "metric": "25K+ applications",
+        "summary": "Production engineering and operations for a nonprofit platform handling **29K accounts** and **1.03 TB** of resumable video uploads (**171 tables**, **257 RLS policies**, **65 Edge Functions**, hash-locked/rollback-safe writes, **148 post-deploy invariants**, and privacy-preserving exports). Designed a **Generative UI** & AI dashboard architecture using typed tool calling over aggregates (spec-driven panel charts, no raw SQL or PII exposed to the model).",
+        "stack": ["React", "TypeScript", "Supabase", "PostgreSQL", "Edge Functions", "Generative UI (design)", "Tool Calling"]
+      },
+      {
+        "title": "Multi-Agent US Zoning System",
+        "metric": "1,040+ properties",
+        "summary": "Multi-agent zoning and comps system for US commercial real estate, combining ArcGIS spatial queries (**6 counties**), AI-assisted municipal code lookup (**71 jurisdictions**), and a **10.6K-chunk** vector RAG fallback across **266 fields**.",
+        "stack": ["Python", "GPT-5.2", "Supabase pgvector", "ArcGIS", "RAG"]
+      },
+      {
+        "title": "Omnichannel AI Support (FAQAI)",
+        "metric": "Multi-tenant SaaS",
+        "summary": "Multi-tenant SaaS platform with **41 API routes**, **9 async media/RAG pipelines** powered by Pinecone, tiered **OpenAI GPT-5 / Vertex AI Gemini** routing, self-hosted WhatsApp, Sentry monitoring, and a published Rollup React widget.",
+        "stack": ["Next.js 16", "TypeScript", "Python", "Trigger.dev v4", "Pinecone", "Docker", "Redis"]
+      },
+      {
+        "title": "Real-Time Voice Moderator (Navi)",
+        "metric": "Real-time",
+        "summary": "Real-time AI meeting moderator streaming dual **24 kHz PCM16** channels with wake-word handoff, **5 live function-calling tools**, GPT-4.1-nano turn routing, and Firebase/Firestore BFF auth.",
+        "stack": ["Next.js 15", "TypeScript", "OpenAI Realtime", "Web Audio", "Firebase", "AWS Amplify"]
+      }
     ],
     "technologies": [
       "Python",
@@ -21,10 +60,11 @@
       "OpenAI API",
       "Google Gemini",
       "PyTorch",
+      "CUDA",
       "Supabase",
       "PostgreSQL",
-      "n8n",
       "Trigger.dev",
+      "Docker",
       "Terraform",
       "AWS"
     ]
@@ -33,12 +73,27 @@
     "role": "Full-Stack Software Engineer",
     "company": "Freelancer",
     "location": "Paraná, Brazil (Remote)",
-    "period": "Mar 2019 – Dec 2023",
+    "period": "Nov 2019 – Nov 2023",
     "icon": "faSolidBriefcase",
+    "logo": "assets/images/code-freelance.svg",
     "includeInCv": true,
     "achievements": [
-      "Built and scaled **BlogMIL** (**200K+ users**) and **ng+** (**50K+ users**) end-to-end using React, Next.js, TypeScript, GraphQL, and headless CMS/API integrations.",
-      "Delivered production web platforms, REST APIs, and cloud deployments for multiple clients, owning architecture, UI implementation, and SEO/performance optimization."
+      "Built **BlogMIL** (**200,000+ monthly users**) with React, Gatsby, and GraphQL, integrating content from the Blogger API.",
+      "Designed in Figma and built **ng+** (**50,000+ organic monthly visits**) with Next.js, TypeScript, and Sanity CMS, and delivered REST APIs and cloud deployments for clients."
+    ],
+    "highlights": [
+      {
+        "title": "BlogMIL",
+        "metric": "200K+ monthly users",
+        "summary": "End-to-end news portal built with React, Gatsby, and GraphQL, featuring a custom plugin to import posts and pages from the Blogger API.",
+        "stack": ["React", "Gatsby", "GraphQL", "Blogger API"]
+      },
+      {
+        "title": "ng+ & Client Web Platforms",
+        "metric": "50K+ organic visits/mo",
+        "summary": "Prototyped in Figma and built the ng+ gaming news platform (**50,000+ organic monthly visits**) with Sanity webhook revalidation, alongside REST APIs and cloud deployments for clients.",
+        "stack": ["Next.js", "TypeScript", "Sanity CMS", "Figma", "Node.js", "PostgreSQL"]
+      }
     ],
     "technologies": ["TypeScript", "React", "Next.js", "Node.js", "NestJS", "GraphQL", "PostgreSQL"]
   },
@@ -46,12 +101,12 @@
     "role": "Teaching Assistant — Web Programming",
     "company": "Universidade Tecnológica Federal do Paraná – UTFPR",
     "location": "Paraná, Brazil",
-    "period": "Apr 2020 – Nov 2021",
+    "period": "Mar 2020 – Jan 2021",
     "icon": "faSolidGraduationCap",
     "showOnSite": false,
     "includeInCv": true,
     "achievements": [
-      "Mentored undergraduate students in HTML, CSS, JavaScript, and web fundamentals, authoring hands-on examples, exercises, and study materials."
+      "Supported undergraduate students in HTML, CSS, JavaScript, and web fundamentals, creating hands-on examples, exercises, and study materials."
     ],
     "technologies": ["HTML", "CSS", "JavaScript"]
   }

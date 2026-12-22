@@ -1,5 +1,5 @@
 <app-card>
-  <app-card-header title="Educação" i18n-title="@@educationTitle" icon="remixGraduationCapFill" />
+  <app-card-header title="Formação" i18n-title="@@educationTitle" icon="remixGraduationCapFill" />
   <div class="container">
     @for (education of educations.value(); track education.name) {
     <app-card-button>
@@ -10,7 +10,7 @@
         [attr.aria-label]="education.name"
         (click)="selected.set(education)"
       >
-        <img [src]="education.logo" [alt]="education.institution" class="course__logo" />
+        <img [src]="education.logo" alt="" aria-hidden="true" class="course__logo" />
       </button>
     </app-card-button>
     }
@@ -24,11 +24,32 @@
   (closed)="selected.set(null)"
 >
   @if (selected(); as education) {
-  <p class="detail__period">
-    {{ education.degree }} · {{ education.institution }} · {{ education.start }}@if (education.end) { – {{ education.end }}}@if (education.gpa) { · {{ education.gpa }}}
-  </p>
-  <ul class="detail__list">
-    <li>{{ education.description }}</li>
-  </ul>
+  <div class="detail__meta">
+    <span class="detail__period">
+      {{ education.start }}@if (education.end) { – {{ education.end }}}
+    </span>
+    @if (education.location) {
+    <span class="detail__location">{{ education.location }}</span>
+    }
+  </div>
+  <div class="detail__card">
+    <div class="detail__card-head">
+      <h4 class="detail__card-title">{{ education.institutionFull ?? education.institution }}</h4>
+      @if (education.gpa) {
+      <span class="detail__card-metric">{{ education.gpa }}</span>
+      } @else if (education.status) {
+      <span class="detail__card-metric">{{ education.status }}</span>
+      }
+    </div>
+    <p class="detail__card-subtitle">{{ education.degree }}</p>
+    <p class="detail__card-body">{{ education.description }}</p>
+    @if (education.topics?.length) {
+    <ul class="detail__card-tags" role="list">
+      @for (topic of education.topics; track topic) {
+      <li class="detail__card-tag">{{ topic }}</li>
+      }
+    </ul>
+    }
+  </div>
   }
 </app-detail-dialog>

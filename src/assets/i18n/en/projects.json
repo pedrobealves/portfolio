@@ -2,63 +2,71 @@
   {
     "title": "Circulogi",
     "year": "2025",
+    "badge": "B.Sc. Thesis · CREA Nominee",
     "site": "https://circulogi.pedrobernardi.com/",
     "github": "https://github.com/pedrobealves/circulogi",
     "image": "assets/images/projects/circulogi.jpeg",
-    "description": "Web application for simulating combinational and sequential digital circuits represented as directed graphs, showing the boolean sub-expression at each node output for teaching purposes. B.Sc. thesis in Computer Engineering at UTFPR — CREA Thesis of the Year Nominee.",
+    "description": "Web simulator for combinational and sequential digital circuits built with Nuxt and Vue, representing circuits as directed graphs. Change an input to trace signals and inspect each logic gate's Boolean expression. Computer Engineering B.Sc. thesis at UTFPR — Nominated for a CREA undergraduate thesis award.",
     "cvFeatured": true,
     "cvTitle": "Circulogi (B.Sc. Thesis)",
-    "cvSubtitle": "Digital Circuits Simulator — CREA Thesis of the Year Nominee",
+    "cvSubtitle": "Digital Circuits Simulator — CREA Undergraduate Thesis Award Nominee",
     "cvLocation": "Brazil",
     "cvBullets": [
-      "Built a web-based directed-graph digital circuit simulator (Rust, WebAssembly, Web Workers, Vue, Pinia) enabling visual property analysis, simulation, and graph sharing; actively adopted in university digital-circuits courses."
+      "Built Circulogi, a directed-graph digital circuit simulator in Nuxt, Vue, and TypeScript that displays the Boolean expression at each logic gate's output and lets users share circuits by link."
     ],
     "technologies": [
       "Nuxt",
       "Vue 3",
+      "TypeScript",
       "Pinia",
       "v-network-graph",
-      "Rust",
-      "WebAssembly",
       "Prisma",
       "PostgreSQL",
       "Supabase",
-      "Vitest",
       "AWS Amplify"
     ]
   },
   {
+    "title": "BlogMIL",
+    "year": "2017",
+    "badge": "200K+ monthly users",
+    "github": "https://github.com/pedrobealves/blog-mil-gatsby-blogger",
+    "image": "assets/images/projects/screen-5.webp",
+    "description": "News portal (200,000+ monthly users) built with React, Gatsby, and GraphQL, featuring a custom plugin to import posts and pages from the Blogger API.",
+    "technologies": ["React", "Gatsby", "GraphQL", "Blogger API"]
+  },
+  {
     "title": "ng+",
     "year": "2023",
-    "site": "https://www.newgamemais.com/",
+    "badge": "50K+ organic visits/mo",
+    "site": "https://ng-mais-nextjs-sanity.vercel.app/",
     "image": "assets/images/projects/screen-1.webp",
     "github": "https://github.com/pedrobealves/ng-mais-nextjs-sanity",
-    "description": "End-to-end gaming news platform (50K+ users) built with Next.js, Sanity CMS, and Blogger API webhooks, owning low- and high-fidelity design prototypes, architecture, and SEO.",
+    "description": "Gaming news platform (50,000+ organic monthly visits) prototyped in Figma and built with Next.js, TypeScript, and Sanity CMS. A Sanity webhook triggers site revalidation whenever content changes.",
     "technologies": [
       "Next.js",
+      "TypeScript",
       "Tailwind CSS",
       "Sanity CMS",
       "Figma",
-      "TypeScript",
-      "Blogger API",
       "Webhooks"
     ]
   },
   {
-    "title": "GitHub Profile README Automation",
+    "title": "GitHub Profile README Generator",
     "year": "2023",
     "github": "https://github.com/pedrobealves/pedrobealves",
     "image": "assets/images/projects/screen-2.webp",
-    "description": "Go and Docker automation service that dynamically generates and updates a GitHub profile README.",
+    "description": "Go and Docker tool that automatically generates and updates a GitHub profile README from JSON data and Go text templates.",
     "technologies": ["Go", "Docker"]
   },
   {
-    "title": "2D Kinematics Physics Simulator (MRU & MRUV)",
+    "title": "2D Kinematics Simulator",
     "year": "2023",
     "site": "https://pedrobealves.github.io/phy-ellp-rust/",
     "github": "https://github.com/pedrobealves/phy-ellp-rust",
     "image": "assets/images/projects/screen-6.webp",
-    "description": "Interactive 2D uniform and uniformly accelerated motion simulator built in Rust and WebAssembly to support physics education in the ELLP university extension program.",
+    "description": "Interactive 2D simulator built with Rust and WebAssembly for the ELLP university outreach program to explore constant-velocity and constant-acceleration motion.",
     "technologies": ["Rust", "WebAssembly", "Macroquad"]
   },
   {
@@ -67,7 +75,7 @@
     "site": "https://pedrobealves.github.io/bouger-unity/",
     "github": "https://github.com/pedrobealves/bouger-unity",
     "image": "assets/images/projects/screen-7.webp",
-    "description": "2D puzzle-platformer game with strategy mechanics built in C# and Unity.",
+    "description": "2D puzzle-platformer built with C# and Unity where players move cubes and teleport to them to solve puzzles.",
     "technologies": ["C#", "Unity"]
   },
   {
@@ -76,39 +84,31 @@
     "site": "https://macko.vercel.app/",
     "github": "https://github.com/pedrobealves/macko-next-prismic",
     "image": "assets/images/projects/screen-3.webp",
-    "description": "Career guidance web platform built with Next.js, TypeScript, and Prismic CMS.",
+    "description": "Career guidance web platform prototyped in Figma and built with Next.js, TypeScript, and Prismic CMS.",
     "technologies": ["Next.js", "Bootstrap", "TypeScript", "Prismic CMS", "Figma"]
   },
   {
-    "title": "Class Rescheduling Management — UTFPR",
+    "title": "Class Rescheduling at UTFPR",
     "year": "2019",
     "github": "https://github.com/pedrobealves/software-architecture-troubleshooting-standards",
     "image": "assets/images/projects/screen-4.webp",
-    "description": "Academic software architecture project implementing a class rescheduling management API with Spring Boot, PostgreSQL, PL/SQL, and Swagger.",
-    "technologies": ["Spring Boot", "PostgreSQL", "PL/SQL", "Swagger"]
+    "description": "Spring Boot API for managing class rescheduling requests, built for a software architecture course at UTFPR.",
+    "technologies": ["Spring Boot", "Java", "JPA", "H2"]
   },
   {
-    "title": "BlogMIL",
-    "year": "2017",
-    "github": "https://github.com/pedrobealves/blog-mil-gatsby-blogger",
-    "image": "assets/images/projects/screen-5.webp",
-    "description": "High-traffic news portal (200K+ users) built with React, Gatsby, GraphQL, and Blogger API integration.",
-    "technologies": ["React", "Gatsby", "GraphQL", "Blogger API"]
-  },
-  {
-    "title": "RebindBlock Browser Extension",
+    "title": "RebindBlock",
     "year": "2022",
     "github": "https://github.com/pedrobealves/rebindblock-extension-js",
     "image": "assets/images/projects/screen-8.webp",
-    "description": "Browser security extension designed to detect and prevent DNS rebinding attacks.",
+    "description": "JavaScript browser extension designed to detect and block DNS rebinding attack attempts.",
     "technologies": ["JavaScript"]
   },
   {
-    "title": "Authenticated Relay Controller with PIC18F4550",
+    "title": "PIC18F4550 Relay Controller",
     "year": "2023",
     "github": "https://github.com/pedrobealves/circuit-breaker-auth",
     "image": "assets/images/projects/screen-9.webp",
-    "description": "Embedded relay switch controller with authentication and real-time status monitoring implemented in C for the PIC18F4550 microcontroller.",
+    "description": "Embedded relay controller implemented in C for the PIC18F4550 microcontroller, featuring tiered access control and temperature monitoring.",
     "technologies": ["PIC Microcontroller", "C"]
   }
 ]

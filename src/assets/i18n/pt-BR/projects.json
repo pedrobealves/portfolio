@@ -2,63 +2,71 @@
   {
     "title": "Circulogi",
     "year": "2025",
+    "badge": "TCC · Indicado CREA",
     "site": "https://circulogi.pedrobernardi.com/",
     "github": "https://github.com/pedrobealves/circulogi",
     "image": "assets/images/projects/circulogi.jpeg",
-    "description": "Aplicação web para simulação de circuitos digitais combinacionais e sequenciais representados como grafos direcionados, exibindo a subexpressão booleana na saída de cada nó para uso didático. Trabalho de conclusão do curso de Engenharia de Computação na UTFPR — Indicado ao Prêmio TCC do Ano (CREA).",
+    "description": "Simulador web de circuitos digitais combinacionais e sequenciais em Nuxt e Vue que representa circuitos como grafos direcionados. Ao alterar uma entrada, é possível acompanhar o sinal e a expressão booleana na saída de cada porta lógica. TCC de Engenharia de Computação na UTFPR — Indicado ao Prêmio TCC do Ano (CREA).",
     "cvFeatured": true,
     "cvTitle": "Circulogi (TCC)",
     "cvSubtitle": "Simulador de Circuitos Digitais — Indicado ao Prêmio TCC do Ano (CREA)",
     "cvLocation": "Brasil",
     "cvBullets": [
-      "Desenvolveu aplicação web de simulação e análise visual de circuitos digitais por grafos direcionados (Rust, WebAssembly, Web Workers, Vue, Pinia) com compartilhamento interativo, utilizada em disciplinas de circuitos digitais na universidade."
+      "Desenvolveu o Circulogi, simulador web de circuitos digitais por grafos direcionados em Nuxt, Vue e TypeScript que exibe a expressão booleana na saída de cada porta lógica e permite compartilhar circuitos por link."
     ],
     "technologies": [
       "Nuxt",
       "Vue 3",
+      "TypeScript",
       "Pinia",
       "v-network-graph",
-      "Rust",
-      "WebAssembly",
       "Prisma",
       "PostgreSQL",
       "Supabase",
-      "Vitest",
       "AWS Amplify"
     ]
   },
   {
+    "title": "BlogMIL",
+    "year": "2017",
+    "badge": "200 mil+ usuários/mês",
+    "github": "https://github.com/pedrobealves/blog-mil-gatsby-blogger",
+    "image": "assets/images/projects/screen-5.webp",
+    "description": "Portal de notícias (200 mil+ usuários mensais) desenvolvido com React, Gatsby e GraphQL, com plugin personalizado para importar posts e páginas da API do Blogger.",
+    "technologies": ["React", "Gatsby", "GraphQL", "Blogger API"]
+  },
+  {
     "title": "ng+",
     "year": "2023",
-    "site": "https://www.newgamemais.com/",
+    "badge": "50 mil+ acessos/mês",
+    "site": "https://ng-mais-nextjs-sanity.vercel.app/",
     "image": "assets/images/projects/screen-1.webp",
     "github": "https://github.com/pedrobealves/ng-mais-nextjs-sanity",
-    "description": "Plataforma de notícias de games (50 mil+ usuários) desenvolvida de ponta a ponta com Next.js, Sanity CMS e webhooks da Blogger API, incluindo protótipos de baixa e alta fidelidade, arquitetura e SEO.",
+    "description": "Plataforma de notícias de games (50 mil+ acessos orgânicos mensais) prototipada no Figma e desenvolvida com Next.js, TypeScript e Sanity CMS. Quando o conteúdo muda no CMS, um webhook do Sanity aciona a revalidação do site.",
     "technologies": [
       "Next.js",
+      "TypeScript",
       "Tailwind CSS",
       "Sanity CMS",
       "Figma",
-      "TypeScript",
-      "Blogger API",
       "Webhooks"
     ]
   },
   {
-    "title": "Automatização de README no GitHub",
+    "title": "Gerador de README para GitHub",
     "year": "2023",
     "github": "https://github.com/pedrobealves/pedrobealves",
     "image": "assets/images/projects/screen-2.webp",
-    "description": "Sistema desenvolvido em Go e Docker para automatizar a geração e atualização do README de perfil no GitHub.",
+    "description": "Ferramenta em Go e Docker que gera e atualiza automaticamente o README de perfil no GitHub a partir de dados em JSON e templates de texto.",
     "technologies": ["Go", "Docker"]
   },
   {
-    "title": "Simulador de física MRU e MRUV em 2D",
+    "title": "Simulador 2D de cinemática",
     "year": "2023",
     "site": "https://pedrobealves.github.io/phy-ellp-rust/",
     "github": "https://github.com/pedrobealves/phy-ellp-rust",
     "image": "assets/images/projects/screen-6.webp",
-    "description": "Simulador interativo 2D de movimento uniforme e uniformemente variado em Rust e WebAssembly para auxiliar no ensino de física no Projeto de Extensão ELLP.",
+    "description": "Simulador interativo 2D em Rust e WebAssembly para explorar movimento uniforme (MRU) e uniformemente variado (MRUV) no Projeto de Extensão ELLP.",
     "technologies": ["Rust", "WebAssembly", "Macroquad"]
   },
   {
@@ -67,7 +75,7 @@
     "site": "https://pedrobealves.github.io/bouger-unity/",
     "github": "https://github.com/pedrobealves/bouger-unity",
     "image": "assets/images/projects/screen-7.webp",
-    "description": "Jogo de plataforma 2D com elementos de quebra-cabeça e estratégia desenvolvido em C# e Unity.",
+    "description": "Jogo de plataforma e quebra-cabeça em C# e Unity no qual o jogador move cubos e se teletransporta até eles para superar fases.",
     "technologies": ["C#", "Unity"]
   },
   {
@@ -76,39 +84,31 @@
     "site": "https://macko.vercel.app/",
     "github": "https://github.com/pedrobealves/macko-next-prismic",
     "image": "assets/images/projects/screen-3.webp",
-    "description": "Site especializado em orientação profissional desenvolvido com Next.js, TypeScript e Prismic CMS.",
+    "description": "Portal de orientação profissional prototipado no Figma e desenvolvido com Next.js, TypeScript e Prismic CMS.",
     "technologies": ["Next.js", "Bootstrap", "TypeScript", "Prismic CMS", "Figma"]
   },
   {
-    "title": "Gerenciamento de antecipação de aulas — UTFPR",
+    "title": "Antecipação de aulas na UTFPR",
     "year": "2019",
     "github": "https://github.com/pedrobealves/software-architecture-troubleshooting-standards",
     "image": "assets/images/projects/screen-4.webp",
-    "description": "Sistema de gerenciamento de antecipação de aulas desenvolvido como projeto acadêmico de arquitetura de software com Spring Boot, PostgreSQL, PL/SQL e Swagger.",
-    "technologies": ["Spring Boot", "PostgreSQL", "PL/SQL", "Swagger"]
+    "description": "API em Spring Boot para gerenciar solicitações de antecipação de aulas, desenvolvida em projeto acadêmico de arquitetura de software na UTFPR.",
+    "technologies": ["Spring Boot", "Java", "JPA", "H2"]
   },
   {
-    "title": "BlogMIL",
-    "year": "2017",
-    "github": "https://github.com/pedrobealves/blog-mil-gatsby-blogger",
-    "image": "assets/images/projects/screen-5.webp",
-    "description": "Portal de notícias de alto tráfego (200 mil+ usuários) desenvolvido com React, Gatsby, GraphQL e integração com a Blogger API.",
-    "technologies": ["React", "Gatsby", "GraphQL", "Blogger API"]
-  },
-  {
-    "title": "Extensão RebindBlock",
+    "title": "RebindBlock",
     "year": "2022",
     "github": "https://github.com/pedrobealves/rebindblock-extension-js",
     "image": "assets/images/projects/screen-8.webp",
-    "description": "Extensão de navegador voltada para a detecção e prevenção de ataques por DNS rebinding.",
+    "description": "Extensão de navegador em JavaScript projetada para detectar e bloquear tentativas de ataque por DNS rebinding.",
     "technologies": ["JavaScript"]
   },
   {
-    "title": "Interruptor de relés com autenticação e monitoramento (PIC18F4550)",
+    "title": "Controlador de relés com PIC18F4550",
     "year": "2023",
     "github": "https://github.com/pedrobealves/circuit-breaker-auth",
     "image": "assets/images/projects/screen-9.webp",
-    "description": "Controlador embarcado de interruptor de relés com autenticação e monitoramento em tempo real desenvolvido em C para o microcontrolador PIC18F4550.",
+    "description": "Controlador embarcado de relés implementado em C para o microcontrolador PIC18F4550, com controle de acesso por nível e monitoramento de temperatura.",
     "technologies": ["Microcontrolador PIC", "C"]
   }
 ]

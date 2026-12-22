@@ -1,5 +1,5 @@
 <app-card type="row">
-  <nav aria-label="Redes sociais" i18n-aria-label="@@socialNav" style="display: contents">
+  <nav aria-label="Contato e perfis" i18n-aria-label="@@socialNav" style="display: contents">
     @if (profile.value(); as profile) { @for (social of
     profile.socialLinks; track social.name) {
     <app-card-button [screws]="true">
@@ -7,7 +7,7 @@
         [href]="social.href"
         target="_blank"
         rel="noopener noreferrer"
-        [attr.aria-label]="social.label ?? social.name"
+        [attr.aria-label]="linkAriaLabel(social)"
         app-round-button
         size="big"
       >
@@ -15,6 +15,7 @@
           <ng-icon
             class="round-btn__icon icon--purple"
             [name]="social.icon"
+            aria-hidden="true"
           ></ng-icon>
         </div>
       </a>

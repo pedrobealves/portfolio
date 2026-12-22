@@ -4,8 +4,7 @@ import { Home } from './home/home'
 export const routes: Routes = [
   {
     path: '',
-    component: Home,
-    title: 'Pedro Bernardi | Portfolio'
+    component: Home
   },
   {
     path: '**',

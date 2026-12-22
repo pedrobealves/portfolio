@@ -1,31 +1,51 @@
 [
   {
-    "name": "Postgraduate in Applied Generative AI",
-    "cvTitle": "Postgraduate in Applied Generative AI",
+    "name": "Postgraduate Specialization in Applied Generative AI",
+    "shortLabel": "Applied GenAI",
+    "cvTitle": "Postgraduate Specialization in Applied Generative AI",
     "degree": "Specialization (Lato Sensu)",
+    "status": "In progress",
     "institution": "UTFPR",
-    "institutionFull": "Universidade Tecnológica Federal do Paraná – UTFPR",
+    "institutionFull": "Universidade Tecnológica Federal do Paraná (UTFPR)",
     "location": "Curitiba, Brazil",
     "start": "Apr 2026",
     "end": "Expected Jan 2028",
     "cvPeriod": "Apr 2026 – Expected Jan 2028",
     "includeInCv": true,
     "logo": "assets/images/pos-utfpr.svg",
-    "description": "Full generative-AI cycle: LLMOps, RAG and fine-tuning (LoRA/PEFT), autonomous agents with LangGraph, evaluation with RAGAs and TruLens, and governance (NIST AI RMF, EU AI Act). In progress."
+    "description": "In progress. Coursework covers autonomous agents with LangGraph, information retrieval (RAG), fine-tuning (LoRA/PEFT), language model evaluation and operations (LLMOps), and AI governance (NIST AI RMF, EU AI Act).",
+    "topics": [
+      "LangGraph Agents",
+      "RAG",
+      "Fine-Tuning (LoRA/PEFT)",
+      "LLMOps",
+      "RAGAs & TruLens",
+      "NIST AI RMF",
+      "EU AI Act"
+    ]
   },
   {
     "name": "B.Sc. in Computer Engineering",
+    "shortLabel": "Computer Eng.",
     "cvTitle": "B.Sc. in Computer Engineering",
     "degree": "Bachelor's",
     "institution": "UTFPR",
-    "institutionFull": "Universidade Tecnológica Federal do Paraná – UTFPR",
+    "institutionFull": "Universidade Tecnológica Federal do Paraná (UTFPR)",
     "location": "Cornélio Procópio, Brazil",
     "start": "Mar 2017",
     "end": "Jul 2025",
     "cvPeriod": "Mar 2017 – Jul 2025",
-    "gpa": "GPA: 8.5/10",
+    "gpa": "CR: 0.85",
     "includeInCv": true,
     "logo": "assets/images/utfpr.svg",
-    "description": "Software, hardware and integrated systems: algorithms, data structures, software architecture, distributed systems, networks, security, electronics and embedded systems."
+    "description": "Software, hardware, and integrated systems: algorithms, data structures, software architecture, distributed systems, artificial intelligence, networks, security, and embedded systems. Final thesis: Circulogi, a directed-graph digital circuit simulator.",
+    "topics": [
+      "Algorithms",
+      "Software Architecture",
+      "Distributed Systems",
+      "Artificial Intelligence",
+      "Networks & Security",
+      "Embedded Systems"
+    ]
   }
 ]

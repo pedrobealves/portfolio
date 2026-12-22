@@ -36,7 +36,7 @@ describe('loadCvDocument', () => {
     expect(doc.educations[0]?.period).toBe('Apr 2026 – Expected Jan 2028')
     expect(doc.educations[0]?.gpa).toBeUndefined()
     expect(doc.educations[1]?.period).toBe('Mar 2017 – Jul 2025')
-    expect(doc.educations[1]?.gpa).toBe('GPA: 8.5/10')
+    expect(doc.educations[1]?.gpa).toBe('CR: 0.85')
     expect(doc.projects.map((project) => project.title)).toContain('Circulogi (B.Sc. Thesis)')
     expect(doc.skillRows.map((row) => row.key)).toEqual([
       'ai',
@@ -69,7 +69,7 @@ describe('loadCvDocument', () => {
         'IA e LLMs',
         'Arquitetura e Backend',
         'Frontend',
-        'Cloud e DevOps',
+        'Nuvem e DevOps',
         'Idiomas'
       ])
     } finally {
@@ -239,7 +239,7 @@ describe('renderCvHtml and formatInlineBold', () => {
     expect(html).toContain('EDUCATION')
     expect(html).toContain('Apr 2026 – Expected Jan 2028')
     expect(html).toContain('Mar 2017 – Jul 2025')
-    expect(html).toContain('GPA: 8.5/10')
+    expect(html).toContain('CR: 0.85')
     expect(html).toContain('PROJECTS AND AWARDS')
     expect(html).toContain('SKILLS')
     expect(html).toContain('<strong>5–7 stage</strong>')

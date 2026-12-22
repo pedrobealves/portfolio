@@ -18,6 +18,7 @@ describe('HomeContact', () => {
     const link = (fixture.nativeElement as HTMLElement).querySelector('a') as HTMLAnchorElement
     expect(link.getAttribute('href')).toBe('assets/cv/Pedro_Bernardi_CV_PT-BR.pdf')
     expect(link.getAttribute('download')).toBe('Pedro_Bernardi_CV_PT-BR.pdf')
+    expect(link.getAttribute('aria-label')).toContain('PDF')
     expect(link.textContent?.trim()).toBe('Baixar CV')
   })
 

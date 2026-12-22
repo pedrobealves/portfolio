@@ -10,7 +10,11 @@
         [attr.aria-label]="experience.role + ' — ' + experience.company"
         (click)="selected.set(experience)"
       >
-        <ng-icon class="icon--yellow" [name]="experience.icon" />
+        @if (experience.logo) {
+        <img [src]="experience.logo" alt="" aria-hidden="true" class="role__logo" />
+        } @else {
+        <ng-icon class="icon--yellow" [name]="experience.icon" aria-hidden="true" />
+        }
       </button>
     </app-card-button>
     }
@@ -19,12 +23,44 @@
 
 <app-detail-dialog
   [open]="selected() !== null"
+  [logo]="selected()?.logo ?? ''"
   [icon]="selected()?.icon ?? ''"
   [title]="(selected()?.role ?? '') + ' — ' + (selected()?.company ?? '')"
   (closed)="selected.set(null)"
 >
   @if (selected(); as experience) {
-  <p class="detail__period">{{ experience.period }}</p>
+  <div class="detail__meta">
+    <span class="detail__period">{{ experience.period }}</span>
+    @if (experience.location) {
+    <span class="detail__location">{{ experience.location }}</span>
+    }
+  </div>
+  @if (experience.highlights?.length) {
+  <ul class="detail__cards">
+    @for (highlight of experience.highlights; track highlight.title) {
+    <li class="detail__card">
+      <div class="detail__card-head">
+        <h4 class="detail__card-title">{{ highlight.title }}</h4>
+        @if (highlight.metric) {
+        <span class="detail__card-metric">{{ highlight.metric }}</span>
+        }
+      </div>
+      <p class="detail__card-body">
+        @for (segment of formatAchievement(highlight.summary); track $index) {
+        @if (segment.bold) {<strong>{{ segment.text }}</strong>} @else {{{ segment.text }}}
+        }
+      </p>
+      @if (highlight.stack?.length) {
+      <ul class="detail__card-tags" role="list">
+        @for (tech of highlight.stack; track tech) {
+        <li class="detail__card-tag">{{ tech }}</li>
+        }
+      </ul>
+      }
+    </li>
+    }
+  </ul>
+  } @else {
   <ul class="detail__list">
     @for (achievement of experience.achievements; track achievement) {
     <li>
@@ -34,6 +70,7 @@
     </li>
     }
   </ul>
+  }
   <p class="detail__tech">{{ experience.technologies.join(' · ') }}</p>
   }
 </app-detail-dialog>

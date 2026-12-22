@@ -28,7 +28,9 @@ describe('App', () => {
     TestBed.createComponent(App)
     const doc = TestBed.inject(DOCUMENT)
     expect(doc.documentElement.lang).toBe('pt-BR')
-    expect(TestBed.inject(Title).getTitle()).toContain('AI Software Engineer')
+    expect(TestBed.inject(Title).getTitle()).toBe(
+      'Pedro Bernardi | Engenheiro de IA · Arquitetura de software'
+    )
   })
 
   it('renders the home page on the root route', async () => {
