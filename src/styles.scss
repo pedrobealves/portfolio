@@ -166,7 +166,56 @@ button:focus-visible {
   display: flex;
 }
 
+.dialog__body {
+  scrollbar-width: thin;
+  scrollbar-color: $soft-purple $dark-purple;
+
+  &::-webkit-scrollbar {
+    width: 0.55em;
+  }
+
+  &::-webkit-scrollbar-track {
+    background-color: $dark-purple;
+    border-radius: $radius-pill;
+  }
+
+  &::-webkit-scrollbar-thumb {
+    background-color: $soft-purple;
+    border-radius: $radius-pill;
+    border: 0.12em solid $dark-purple;
+  }
+
+  &::-webkit-scrollbar-thumb:hover {
+    background-color: $white-purple;
+  }
+}
+
 .detail {
+  &__meta {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.45em 1em;
+    background-color: $dark-purple;
+    border: 0.08em solid $soft-purple;
+    border-radius: $radius-md;
+    padding: 0.85em $padding;
+
+    .detail__period {
+      background-color: transparent;
+      border-radius: 0;
+      padding: 0;
+      font-weight: 800;
+    }
+  }
+
+  &__location {
+    color: $pale-purple;
+    font-size: 0.88em;
+    font-weight: 700;
+  }
+
   &__period,
   &__list li,
   &__tech {
@@ -174,15 +223,98 @@ button:focus-visible {
     border-radius: $radius-md;
     padding: $padding;
   }
+
   &__period {
     color: $green;
   }
+
   &__list {
     display: flex;
     flex-direction: column;
     gap: $padding;
+
+    li {
+      border: 0.08em solid $soft-purple;
+      font-weight: 400;
+      line-height: 1.55;
+    }
   }
+
+  &__cards {
+    display: flex;
+    flex-direction: column;
+    gap: 0.85em;
+  }
+
+  &__card {
+    background-color: $dark-purple;
+    border: 0.08em solid $soft-purple;
+    border-radius: $radius-md;
+    padding: 1em 1.15em;
+    display: flex;
+    flex-direction: column;
+    gap: 0.6em;
+  }
+
+  &__card-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.45em 0.75em;
+  }
+
+  &__card-title {
+    color: $neutral-50;
+    font-size: 0.98em;
+    font-weight: 800;
+    letter-spacing: 0.02em;
+  }
+
+  &__card-metric {
+    color: $yellow;
+    background-color: $purple;
+    border: 0.08em solid $soft-purple;
+    border-radius: $radius-pill;
+    padding: 0.22em 0.7em;
+    font-size: 0.78em;
+    font-weight: 800;
+    letter-spacing: 0.03em;
+    white-space: nowrap;
+  }
+
+  &__card-body {
+    color: $smoke;
+    font-size: 0.93em;
+    font-weight: 400;
+    line-height: 1.55;
+
+    strong {
+      color: $neutral-50;
+      font-weight: 700;
+    }
+  }
+
+  &__card-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4em;
+    padding-top: 0.15em;
+  }
+
+  &__card-tag {
+    background-color: $purple;
+    border: 0.08em solid $soft-purple;
+    color: $pale-purple;
+    border-radius: $radius-sm;
+    padding: 0.2em 0.55em;
+    font-size: 0.76em;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+  }
+
   &__tech {
+    border: 0.08em solid $soft-purple;
     color: $pale-purple;
     font-size: 0.85em;
   }

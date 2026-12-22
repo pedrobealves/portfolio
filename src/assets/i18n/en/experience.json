@@ -14,6 +14,44 @@
       "Architected **FAQAI**, a multi-tenant omnichannel AI support platform (Next.js 16, TypeScript, Python, Trigger.dev v4, retrieval-augmented generation — RAG — with Pinecone) with **41 API routes**, **9 async media/RAG pipelines**, tiered **OpenAI GPT-5 / Vertex AI Gemini** routing, self-hosted WhatsApp (Docker/PostgreSQL/Redis), Sentry monitoring, and a published Rollup React widget.",
       "Engineered **Navi**, a real-time AI voice meeting moderator (Next.js 15, TypeScript, OpenAI Realtime WebSockets, Web Audio AudioWorklet) streaming dual **24 kHz PCM16** channels with wake-word handoff, **5 live function-calling tools**, GPT-4.1-nano turn routing, and Firebase/Firestore BFF auth on AWS Amplify."
     ],
+    "highlights": [
+      {
+        "title": "GPU Computer-Vision POC",
+        "metric": "5.8 → 1.6 pieces",
+        "summary": "Few-shot counting proof of concept for industrial scaffolding (~900 SKUs), delivering **50 configured products**, **79 test deploys** in 1 month, and in-memory RT-DETR facial blur (privacy/LGPD). Reduced internal benchmark counting error on one component type from **5.8 to 1.6 pieces** across CountGD++, SAM 3, and GeCo2.",
+        "stack": ["CountGD++", "PyTorch", "CUDA", "AWS EC2 GPU", "FastAPI", "React 19", "PostgreSQL 17", "Terraform"]
+      },
+      {
+        "title": "Multimodal Document Pipeline",
+        "metric": "~40K docs/wk",
+        "summary": "A **5–7 stage** workflow for a UK mortgage fintech automating intake, OCR, classification, extraction, **derived fields**, and validation across **90+ document types**, with automated retry/fallback and **632-creditor** fuzzy matching.",
+        "stack": ["Gemini 3.1/2.5 Pro", "OAuth2 REST", "Elasticsearch"]
+      },
+      {
+        "title": "Production Scholarship Platform",
+        "metric": "25K+ applications",
+        "summary": "Production engineering and operations for a nonprofit platform handling **29K accounts** and **1.03 TB** of resumable video uploads. Built across **171 tables**, **257 RLS policies**, and **65 Edge Functions** with hash-locked/rollback-safe writes, **148 post-deploy invariants**, and privacy-preserving exports.",
+        "stack": ["React", "TypeScript", "Supabase", "PostgreSQL", "Edge Functions"]
+      },
+      {
+        "title": "Multi-Agent US Zoning System",
+        "metric": "1,040+ properties",
+        "summary": "Multi-agent zoning and comps system for US commercial real estate, combining ArcGIS spatial queries (**6 counties**), AI-assisted municipal code lookup (**71 jurisdictions**), and a **10.6K-chunk** vector RAG fallback across **266 fields**.",
+        "stack": ["Python", "GPT-5.2", "Supabase pgvector", "ArcGIS", "RAG"]
+      },
+      {
+        "title": "Omnichannel AI Support (FAQAI)",
+        "metric": "Multi-tenant SaaS",
+        "summary": "Multi-tenant SaaS platform with **41 API routes**, **9 async media/RAG pipelines** powered by Pinecone, tiered **OpenAI GPT-5 / Vertex AI Gemini** routing, self-hosted WhatsApp, Sentry monitoring, and a published Rollup React widget.",
+        "stack": ["Next.js 16", "TypeScript", "Python", "Trigger.dev v4", "Pinecone", "Docker", "Redis"]
+      },
+      {
+        "title": "Real-Time Voice Moderator (Navi)",
+        "metric": "Real-time",
+        "summary": "Real-time AI meeting moderator streaming dual **24 kHz PCM16** channels with wake-word handoff, **5 live function-calling tools**, GPT-4.1-nano turn routing, and Firebase/Firestore BFF auth.",
+        "stack": ["Next.js 15", "TypeScript", "OpenAI Realtime", "Web Audio", "Firebase", "AWS Amplify"]
+      }
+    ],
     "technologies": [
       "Python",
       "FastAPI",
@@ -40,6 +78,20 @@
     "achievements": [
       "Built **BlogMIL** (**200,000+ monthly users**) with React, Gatsby, and GraphQL, integrating content from the Blogger API.",
       "Designed in Figma and built **ng+** (**50,000+ organic monthly visits**) with Next.js, TypeScript, and Sanity CMS, and delivered REST APIs and cloud deployments for clients."
+    ],
+    "highlights": [
+      {
+        "title": "BlogMIL",
+        "metric": "200K+ monthly users",
+        "summary": "End-to-end news portal built with React, Gatsby, and GraphQL, featuring a custom plugin to import posts and pages from the Blogger API.",
+        "stack": ["React", "Gatsby", "GraphQL", "Blogger API"]
+      },
+      {
+        "title": "ng+ & Client Web Platforms",
+        "metric": "50K+ organic visits/mo",
+        "summary": "Prototyped in Figma and built the ng+ gaming news platform (**50,000+ organic monthly visits**) with Sanity webhook revalidation, alongside REST APIs and cloud deployments for clients.",
+        "stack": ["Next.js", "TypeScript", "Sanity CMS", "Figma", "Node.js", "PostgreSQL"]
+      }
     ],
     "technologies": ["TypeScript", "React", "Next.js", "Node.js", "NestJS", "GraphQL", "PostgreSQL"]
   },

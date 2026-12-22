@@ -66,4 +66,56 @@ describe('HomeExperience', () => {
     expect(dialog.textContent).not.toContain('**')
     expect(dialog.querySelector('strong')?.textContent).toBe('90+ tipos')
   })
+
+  it('renders structured highlight cards with title, metric, bold summary, and stack tags when provided', async () => {
+    TestBed.configureTestingModule({
+      imports: [HomeExperience],
+      providers: [
+        provideHttpClient(withFetch()),
+        provideHttpClientTesting(),
+        provideAngularSvgIcon(),
+        { provide: LOCALE_ID, useValue: 'pt-BR' }
+      ]
+    })
+    const http = TestBed.inject(HttpTestingController)
+    const fixture = TestBed.createComponent(HomeExperience)
+    TestBed.tick()
+    http.expectOne('assets/i18n/pt-BR/experience.json').flush([
+      {
+        role: 'Engenheiro de IA',
+        company: 'Meerkat Coding',
+        location: 'Brasil (Remoto)',
+        period: 'Mai 2024 – Atual',
+        icon: 'faSolidRobot',
+        achievements: ['Fallback bullet.'],
+        highlights: [
+          {
+            title: 'POC de Visão Computacional',
+            metric: '5,8 → 1,6 peças',
+            summary: 'Redução de erro para **1,6 peças**.',
+            stack: ['PyTorch', 'CUDA']
+          }
+        ],
+        technologies: ['Python']
+      }
+    ])
+    http.match(() => true).forEach((r) => r.flush([]))
+    await TestBed.inject(ApplicationRef).whenStable()
+    fixture.detectChanges()
+
+    const button = (fixture.nativeElement as HTMLElement).querySelector('.role') as HTMLButtonElement
+    button.click()
+    fixture.detectChanges()
+
+    const dialog = (fixture.nativeElement as HTMLElement).querySelector('dialog') as HTMLDialogElement
+    expect(dialog.querySelector('.detail__location')?.textContent?.trim()).toBe('Brasil (Remoto)')
+    expect(dialog.querySelector('.detail__card-title')?.textContent?.trim()).toBe(
+      'POC de Visão Computacional'
+    )
+    expect(dialog.querySelector('.detail__card-metric')?.textContent?.trim()).toBe('5,8 → 1,6 peças')
+    expect(dialog.querySelector('.detail__card-body strong')?.textContent).toBe('1,6 peças')
+    expect(
+      Array.from(dialog.querySelectorAll('.detail__card-tag')).map((el) => el.textContent?.trim())
+    ).toEqual(['PyTorch', 'CUDA'])
+  })
 })
