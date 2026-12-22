@@ -75,6 +75,7 @@
     "location": "Paraná, Brasil (Remoto)",
     "period": "Nov 2019 – Nov 2023",
     "icon": "faSolidBriefcase",
+    "logo": "assets/images/code-freelance.svg",
     "includeInCv": true,
     "achievements": [
       "Desenvolveu o **BlogMIL** (**200 mil+ usuários mensais**) com React, Gatsby e GraphQL, criando a integração com a API do Blogger.",

@@ -75,6 +75,7 @@
     "location": "Paraná, Brazil (Remote)",
     "period": "Nov 2019 – Nov 2023",
     "icon": "faSolidBriefcase",
+    "logo": "assets/images/code-freelance.svg",
     "includeInCv": true,
     "achievements": [
       "Built **BlogMIL** (**200,000+ monthly users**) with React, Gatsby, and GraphQL, integrating content from the Blogger API.",
