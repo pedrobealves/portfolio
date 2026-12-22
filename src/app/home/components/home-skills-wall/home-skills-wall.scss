@@ -4,12 +4,6 @@
   display: flex;
   flex: 1;
   padding: 0 $padding;
-
-  @media screen and (max-width: 991px) {
-    background-color: $green;
-    border-radius: $border-radius;
-    padding: $padding;
-  }
   .skills {
     width: 100%;
     border-radius: $border-radius;

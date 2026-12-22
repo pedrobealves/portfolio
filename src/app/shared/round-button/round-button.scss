@@ -11,10 +11,6 @@
     display: flex;
     justify-content: center;
     transition: color 0.1s;
-
-    @media screen and (max-width: 991px) {
-      min-height: 5.3em;
-    }
   }
 
   &--small {
@@ -58,11 +54,6 @@
     &--big {
       width: 6.5em;
       height: 6.5em;
-
-      @media screen and (max-width: 991px) {
-        width: 4.8em;
-        height: 4.8em;
-      }
     }
 
     &--purple {

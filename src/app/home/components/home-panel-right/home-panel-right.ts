@@ -6,23 +6,7 @@ import { HomeSound } from '../home-sound/home-sound'
 @Component({
   selector: 'app-home-panel-right',
   imports: [HomeExperience, HomeEducation, HomeSound],
-  template: ` <app-home-experience /> <app-home-sound /> <app-home-education /> `,
-  styles: `
-    @media screen and (max-width: 991px) {
-      :host {
-        display: contents;
-      }
-      app-home-experience {
-        order: 2;
-      }
-      app-home-education {
-        order: 5;
-      }
-      app-home-sound {
-        display: none;
-      }
-    }
-  `,
+  template: ` <app-home-experience /> <app-home-sound /> <app-home-education />  `,
   changeDetection: ChangeDetectionStrategy.OnPush
 })
 export class HomePanelRight {}
